@@ -1,0 +1,6 @@
+/* Microsoft Clarity for Good Coconut (project zo648ieahr). Loads only on the production domain, never on vercel.app.
+   CSP allows only same-origin scripts, so this is a file, not an inline snippet. */
+(()=>{
+ if(!['goodcoconutusa.com','www.goodcoconutusa.com'].includes(location.hostname))return;
+ (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zo648ieahr");
+})();
