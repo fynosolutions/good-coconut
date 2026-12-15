@@ -10096,9 +10096,10 @@
           },
           "image": {
             "source_url": "",
-            "local_path": "",
-            "width": 0,
-            "height": 0
+            "local_path": "images/own/topping-condensed-milk.webp",
+            "width": 1483,
+            "height": 1920,
+            "own": true
           },
           "option_groups": [],
           "sizes": []
@@ -10117,9 +10118,10 @@
           },
           "image": {
             "source_url": "",
-            "local_path": "",
-            "width": 0,
-            "height": 0
+            "local_path": "images/own/topping-osmanthus-jelly.webp",
+            "width": 1483,
+            "height": 1920,
+            "own": true
           },
           "option_groups": [],
           "sizes": []
@@ -10138,9 +10140,10 @@
           },
           "image": {
             "source_url": "",
-            "local_path": "",
-            "width": 0,
-            "height": 0
+            "local_path": "images/own/topping-iced-water-cup.webp",
+            "width": 1483,
+            "height": 1920,
+            "own": true
           },
           "option_groups": [],
           "sizes": []
@@ -10159,9 +10162,10 @@
           },
           "image": {
             "source_url": "",
-            "local_path": "",
-            "width": 0,
-            "height": 0
+            "local_path": "images/own/topping-lychee-coconut-jelly.webp",
+            "width": 1483,
+            "height": 1920,
+            "own": true
           },
           "option_groups": [],
           "sizes": []
@@ -10172,9 +10176,10 @@
           "description_zh": "",
           "image": {
             "source_url": "",
-            "local_path": "",
-            "width": 0,
-            "height": 0
+            "local_path": "images/own/topping-brown-sugar-tapioca-boba.webp",
+            "width": 1483,
+            "height": 1920,
+            "own": true
           },
           "option_groups": [],
           "sizes": [],

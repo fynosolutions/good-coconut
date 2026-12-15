@@ -12039,9 +12039,10 @@
           },
           "image": {
             "source_url": "",
-            "local_path": "",
-            "width": 0,
-            "height": 0
+            "local_path": "images/own/topping-caramel.webp",
+            "width": 1483,
+            "height": 1920,
+            "own": true
           },
           "sizes_from_description": [],
           "quality_notes": [
@@ -12064,9 +12065,10 @@
           },
           "image": {
             "source_url": "",
-            "local_path": "",
-            "width": 0,
-            "height": 0
+            "local_path": "images/own/topping-condensed-milk.webp",
+            "width": 1483,
+            "height": 1920,
+            "own": true
           },
           "sizes_from_description": [],
           "quality_notes": [
@@ -12089,9 +12091,10 @@
           },
           "image": {
             "source_url": "",
-            "local_path": "",
-            "width": 0,
-            "height": 0
+            "local_path": "images/own/topping-cream-foam.webp",
+            "width": 1483,
+            "height": 1920,
+            "own": true
           },
           "sizes_from_description": [],
           "quality_notes": [
@@ -12114,9 +12117,10 @@
           },
           "image": {
             "source_url": "",
-            "local_path": "",
-            "width": 0,
-            "height": 0
+            "local_path": "images/own/topping-osmanthus-jelly.webp",
+            "width": 1483,
+            "height": 1920,
+            "own": true
           },
           "sizes_from_description": [],
           "quality_notes": [
@@ -12139,9 +12143,10 @@
           },
           "image": {
             "source_url": "",
-            "local_path": "",
-            "width": 0,
-            "height": 0
+            "local_path": "images/own/topping-iced-water-cup.webp",
+            "width": 1483,
+            "height": 1920,
+            "own": true
           },
           "sizes_from_description": [],
           "quality_notes": [
@@ -12164,9 +12169,10 @@
           },
           "image": {
             "source_url": "",
-            "local_path": "",
-            "width": 0,
-            "height": 0
+            "local_path": "images/own/topping-coconut-jelly.webp",
+            "width": 1483,
+            "height": 1920,
+            "own": true
           },
           "sizes_from_description": [],
           "quality_notes": [

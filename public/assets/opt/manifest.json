@@ -911,11 +911,75 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/topping-brown-sugar-tapioca-boba.webp": {
+  "h": 1920,
+  "sizes": {
+   "480": "/assets/opt/menu/own/topping-brown-sugar-tapioca-boba-480.webp",
+   "960": "/assets/opt/menu/own/topping-brown-sugar-tapioca-boba-960.webp"
+  },
+  "w": 1483
+ },
+ "/assets/menu/own/topping-caramel.webp": {
+  "h": 1920,
+  "sizes": {
+   "480": "/assets/opt/menu/own/topping-caramel-480.webp",
+   "960": "/assets/opt/menu/own/topping-caramel-960.webp"
+  },
+  "w": 1483
+ },
+ "/assets/menu/own/topping-coconut-jelly.webp": {
+  "h": 1920,
+  "sizes": {
+   "480": "/assets/opt/menu/own/topping-coconut-jelly-480.webp",
+   "960": "/assets/opt/menu/own/topping-coconut-jelly-960.webp"
+  },
+  "w": 1483
+ },
  "/assets/menu/own/topping-coconut-pudding.webp": {
   "h": 1920,
   "sizes": {
    "480": "/assets/opt/menu/own/topping-coconut-pudding-480.webp",
    "960": "/assets/opt/menu/own/topping-coconut-pudding-960.webp"
+  },
+  "w": 1483
+ },
+ "/assets/menu/own/topping-condensed-milk.webp": {
+  "h": 1920,
+  "sizes": {
+   "480": "/assets/opt/menu/own/topping-condensed-milk-480.webp",
+   "960": "/assets/opt/menu/own/topping-condensed-milk-960.webp"
+  },
+  "w": 1483
+ },
+ "/assets/menu/own/topping-cream-foam.webp": {
+  "h": 1920,
+  "sizes": {
+   "480": "/assets/opt/menu/own/topping-cream-foam-480.webp",
+   "960": "/assets/opt/menu/own/topping-cream-foam-960.webp"
+  },
+  "w": 1483
+ },
+ "/assets/menu/own/topping-iced-water-cup.webp": {
+  "h": 1920,
+  "sizes": {
+   "480": "/assets/opt/menu/own/topping-iced-water-cup-480.webp",
+   "960": "/assets/opt/menu/own/topping-iced-water-cup-960.webp"
+  },
+  "w": 1483
+ },
+ "/assets/menu/own/topping-lychee-coconut-jelly.webp": {
+  "h": 1920,
+  "sizes": {
+   "480": "/assets/opt/menu/own/topping-lychee-coconut-jelly-480.webp",
+   "960": "/assets/opt/menu/own/topping-lychee-coconut-jelly-960.webp"
+  },
+  "w": 1483
+ },
+ "/assets/menu/own/topping-osmanthus-jelly.webp": {
+  "h": 1920,
+  "sizes": {
+   "480": "/assets/opt/menu/own/topping-osmanthus-jelly-480.webp",
+   "960": "/assets/opt/menu/own/topping-osmanthus-jelly-960.webp"
   },
   "w": 1483
  },
