@@ -6,7 +6,7 @@
     "address": "41-28 Main St T6, Flushing, NY 11354"
   },
   "source_url": "https://pos.chowbus.com/online-ordering/store/Good-Coconut/15247",
-  "captured_date": "2026-11-21",
+  "captured_date": "2026-12-15",
   "capture_timezone": "Asia/Shanghai",
   "currency": "USD",
   "content_policy": "保留源站全部商品和原始中英文；不导出库存及售罄状态；不补写缺失内容。",
@@ -3224,131 +3224,8 @@
           "sizes": []
         },
         {
-          "id": "3810195",
-          "order": 5,
-          "name_en": "caramel latte (hot)",
-          "name_zh": "焦糖原味拿铁 (热)",
-          "description_en": "Caramel flavored coconut milk",
-          "description_zh": "焦糖风味的椰奶",
-          "price": {
-            "amount": "4.99",
-            "currency": "USD",
-            "display": "$4.99⁺"
-          },
-          "image": {
-            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVFl3TURFek53RUVRbXh2WWdBPS0tdVZ5ZTN1cWV0NUp3MmN0RVNlcXgwcWM4TGVpVjFoUVJaanIxRzkza3dVMD0",
-            "local_path": "images/caramel-latte-hot-5d2b2a56.jpg",
-            "width": 1200,
-            "height": 900
-          },
-          "sizes_from_description": [],
-          "quality_notes": [],
-          "option_groups": [
-            {
-              "id": "107472",
-              "name_en": "sugar level",
-              "name_zh": "糖度",
-              "min_selected_options": 1,
-              "max_selected_options": 1,
-              "options": [
-                {
-                  "id": "735224",
-                  "name_en": "30% sugar",
-                  "name_zh": "30%糖",
-                  "price_adjustment": {
-                    "amount": "0",
-                    "currency": "USD"
-                  }
-                },
-                {
-                  "id": "735225",
-                  "name_en": "50% sugar",
-                  "name_zh": "50%糖",
-                  "price_adjustment": {
-                    "amount": "0",
-                    "currency": "USD"
-                  }
-                },
-                {
-                  "id": "735226",
-                  "name_en": "70% sugar",
-                  "name_zh": "70%糖",
-                  "price_adjustment": {
-                    "amount": "0",
-                    "currency": "USD"
-                  }
-                },
-                {
-                  "id": "744792",
-                  "name_en": "100% sugar",
-                  "name_zh": "100%糖",
-                  "price_adjustment": {
-                    "amount": "0",
-                    "currency": "USD"
-                  }
-                }
-              ]
-            },
-            {
-              "id": "107456",
-              "name_en": "toppings",
-              "name_zh": "小料",
-              "min_selected_options": null,
-              "max_selected_options": null,
-              "options": [
-                {
-                  "id": "766845",
-                  "name_en": "expresso",
-                  "name_zh": "意式浓缩",
-                  "price_adjustment": {
-                    "amount": "1.5",
-                    "currency": "USD"
-                  }
-                },
-                {
-                  "id": "829983",
-                  "name_en": "caramel",
-                  "name_zh": "焦糖酱",
-                  "price_adjustment": {
-                    "amount": "0.49",
-                    "currency": "USD"
-                  }
-                },
-                {
-                  "id": "829984",
-                  "name_en": "condensed milk",
-                  "name_zh": "炼乳",
-                  "price_adjustment": {
-                    "amount": "0.49",
-                    "currency": "USD"
-                  }
-                },
-                {
-                  "id": "1182987",
-                  "name_en": "coconut pudding",
-                  "name_zh": "椰奶布丁",
-                  "price_adjustment": {
-                    "amount": "0.79",
-                    "currency": "USD"
-                  }
-                },
-                {
-                  "id": "1587153",
-                  "name_en": "chocolate pudding",
-                  "name_zh": "巧克力布丁",
-                  "price_adjustment": {
-                    "amount": "0.79",
-                    "currency": "USD"
-                  }
-                }
-              ]
-            }
-          ],
-          "sizes": []
-        },
-        {
           "id": "5029444",
-          "order": 6,
+          "order": 5,
           "name_en": "matcha coconut milk (hot)",
           "name_zh": "抹茶椰椰 (热)",
           "description_en": "Matcha flavored coconut milk",
@@ -3570,7 +3447,7 @@
         },
         {
           "id": "5029449",
-          "order": 7,
+          "order": 6,
           "name_en": "ginger coconut milk (hot)",
           "name_zh": "生姜椰椰 (热)",
           "description_en": "Ginger flavored coconut milk",
@@ -3792,7 +3669,7 @@
         },
         {
           "id": "5029453",
-          "order": 8,
+          "order": 7,
           "name_en": "brown sugar coconut milk (hot)",
           "name_zh": "黑糖椰椰 (热)",
           "description_en": "Brown sugar flavored coconut milk",
@@ -4014,7 +3891,7 @@
         },
         {
           "id": "5029457",
-          "order": 9,
+          "order": 8,
           "name_en": "black sesame coconut milk (hot)",
           "name_zh": "黑芝麻椰椰 (热)",
           "description_en": "black sesame flavored coconut milk",
@@ -4236,7 +4113,7 @@
         },
         {
           "id": "3810198",
-          "order": 10,
+          "order": 9,
           "name_en": "coconut americano",
           "name_zh": "椰青美式",
           "description_en": "Espresso with coconut water",
@@ -4433,7 +4310,7 @@
         },
         {
           "id": "7511563",
-          "order": 11,
+          "order": 10,
           "name_en": "pure orange passion tea",
           "name_zh": "鲜橙果萃百香茶",
           "description_en": "Passion flavored green tea with lemon and orange",
@@ -6712,9 +6589,9 @@
           "description_en": "Kale+Pineapple+avocado  topping:coconut pudding",
           "description_zh": "羽衣甘蓝+菠萝+牛油果 ，小料：椰奶布丁",
           "price": {
-            "amount": "9.59",
+            "amount": "9.09",
             "currency": "USD",
-            "display": "$9.59⁺"
+            "display": "$9.09⁺"
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVGt3TnprNE53RUVRbXh2WWdBPS0tbFJ1L0g2cXFyVkVHcHJXZWxRQmdXdSt3VDBJNk94Z2ZURW5aTkc4ZWZ0ST0",
@@ -10289,6 +10166,69 @@
             }
           ],
           "sizes": []
+        },
+        {
+          "id": "9471391",
+          "description_en": "",
+          "description_zh": "",
+          "image": {
+            "source_url": "",
+            "local_path": "",
+            "width": 0,
+            "height": 0
+          },
+          "option_groups": [],
+          "sizes": [],
+          "order": 19,
+          "name_en": "coconut double",
+          "name_zh": "椰子布丁2吃",
+          "price": {
+            "amount": "12.99",
+            "currency": "USD",
+            "display": "$12.99⁺"
+          }
+        },
+        {
+          "id": "9471395",
+          "description_en": "",
+          "description_zh": "",
+          "image": {
+            "source_url": "",
+            "local_path": "",
+            "width": 0,
+            "height": 0
+          },
+          "option_groups": [],
+          "sizes": [],
+          "order": 20,
+          "name_en": "whole coconut triple pudding",
+          "name_zh": "整颗3吃椰奶布丁",
+          "price": {
+            "amount": "13.99",
+            "currency": "USD",
+            "display": "$13.99⁺"
+          }
+        },
+        {
+          "id": "9494408",
+          "description_en": "",
+          "description_zh": "",
+          "image": {
+            "source_url": "",
+            "local_path": "",
+            "width": 0,
+            "height": 0
+          },
+          "option_groups": [],
+          "sizes": [],
+          "order": 21,
+          "name_en": "matcha red bean coconut pudding",
+          "name_zh": "抹茶红豆椰奶布丁",
+          "price": {
+            "amount": "10.99",
+            "currency": "USD",
+            "display": "$10.99⁺"
+          }
         }
       ]
     },
@@ -11374,8 +11314,79 @@
       ]
     },
     {
-      "id": "231143",
+      "id": "337203",
       "order": 11,
+      "name_en": "Creamy Corn Series",
+      "name_zh": "奶香玉米系列",
+      "items": [
+        {
+          "id": "9457476",
+          "description_en": "",
+          "description_zh": "",
+          "image": {
+            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl3T0RjMk53RUVRbXh2WWdBPS0tcWYvMFgwOUhON2d3c1VEdzFnSEd5OHFUdDRQbFpuZkhuOFo1RVZUVDVMaz0",
+            "local_path": "images/sync/9457476.jpg",
+            "width": 976,
+            "height": 976
+          },
+          "option_groups": [],
+          "sizes": [],
+          "order": 1,
+          "name_en": "goldencorn",
+          "name_zh": "金牌奶香玉米",
+          "price": {
+            "amount": "6.49",
+            "currency": "USD",
+            "display": "$6.49⁺"
+          }
+        },
+        {
+          "id": "9457480",
+          "description_en": "",
+          "description_zh": "",
+          "image": {
+            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl3T0RjMk9RRUVRbXh2WWdBPS0tNmFKdVEzeWp2RFN6NFVzNDYwRkJYT1FuS20wNlllMUpiRFlkV3RST1Y3Yz0",
+            "local_path": "images/sync/9457480.jpg",
+            "width": 976,
+            "height": 976
+          },
+          "option_groups": [],
+          "sizes": [],
+          "order": 2,
+          "name_en": "jasmine corn",
+          "name_zh": "茉香玉米露",
+          "price": {
+            "amount": "6.39",
+            "currency": "USD",
+            "display": "$6.39⁺"
+          }
+        },
+        {
+          "id": "9457484",
+          "description_en": "",
+          "description_zh": "",
+          "image": {
+            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl3T0RjM01RRUVRbXh2WWdBPS0tVFlGcFBDWDdCMzVrUzZKeStTdUkvOTdwN1dGUWJLU3M1aUxWVkgvUzNBQT0",
+            "local_path": "images/sync/9457484.jpg",
+            "width": 1074,
+            "height": 1074
+          },
+          "option_groups": [],
+          "sizes": [],
+          "order": 3,
+          "name_en": "corn matcha",
+          "name_zh": "玉米抹茶",
+          "price": {
+            "amount": "6.95",
+            "currency": "USD",
+            "display": "$6.95⁺"
+          }
+        }
+      ]
+    },
+    {
+      "id": "231143",
+      "order": 12,
       "name_en": "Egg Waffle",
       "name_zh": "奶香鸡蛋仔",
       "items": [
@@ -11387,9 +11398,9 @@
           "description_en": "",
           "description_zh": "",
           "price": {
-            "amount": "6.00",
+            "amount": "6.50",
             "currency": "USD",
-            "display": "$6.00"
+            "display": "$6.50"
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVEEyTVRJd05RRUVRbXh2WWdBPS0tbzZkL0FWbjg3ZjErRTVRMzJNZkJqblhBUlk1V24rWWI4SFVDdnQvb3JzND0",
@@ -11413,9 +11424,9 @@
           "description_en": "",
           "description_zh": "",
           "price": {
-            "amount": "6.75",
+            "amount": "7.25",
             "currency": "USD",
-            "display": "$6.75"
+            "display": "$7.25"
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVEEyTVRJd053RUVRbXh2WWdBPS0tNnhEMDd1YWkxNnhrNXV0RHMyczFMbkFtM2ltRzQ0aklPdmswRzlwR0NLQT0",
@@ -11439,9 +11450,9 @@
           "description_en": "",
           "description_zh": "",
           "price": {
-            "amount": "6.75",
+            "amount": "7.25",
             "currency": "USD",
-            "display": "$6.75"
+            "display": "$7.25"
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVEEyTVRJd09RRUVRbXh2WWdBPS0tMURtWUdPZndRK0w2LzVUMTd1K2N6OStnVU5TNGVyODZ2OWkyQWJVYWMyWT0",
@@ -11465,9 +11476,9 @@
           "description_en": "",
           "description_zh": "",
           "price": {
-            "amount": "6.75",
+            "amount": "7.25",
             "currency": "USD",
-            "display": "$6.75"
+            "display": "$7.25"
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVEEyTVRJeE1RRUVRbXh2WWdBPS0tbWd5OHlLc3I3ZnNrVXZXdVBibnJBYlYxc0xwYncwSTU3Wmt0MU5yODZBND0",
@@ -11491,9 +11502,9 @@
           "description_en": "",
           "description_zh": "",
           "price": {
-            "amount": "6.75",
+            "amount": "7.25",
             "currency": "USD",
-            "display": "$6.75"
+            "display": "$7.25"
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVEEyTVRJeE13RUVRbXh2WWdBPS0tR3NCOFRFRzVPZ3ZTSUFjaTJNUWgwV1A3RERwb1hVUFhuNVA2ZklqMzRuYz0",
@@ -11517,9 +11528,9 @@
           "description_en": "",
           "description_zh": "",
           "price": {
-            "amount": "7.50",
+            "amount": "8.00",
             "currency": "USD",
-            "display": "$7.50⁺"
+            "display": "$8.00⁺"
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVEV4TURreE9BRUVRbXh2WWdBPS0tdDQwSjF2LzNUSU1wWXc3dFJYSFQ5ajl2bys0VmdmKzBFRUwzY0trS3lpbz0",
@@ -11607,9 +11618,9 @@
           "description_en": "",
           "description_zh": "",
           "price": {
-            "amount": "8.99",
+            "amount": "9.75",
             "currency": "USD",
-            "display": "$8.99"
+            "display": "$9.75"
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVEUxTWpFMk5BRUVRbXh2WWdBPS0tbVNLa09Wc1dMSWlRMVJqTHNIdHE2UXNpTGErLytQeFJTWnllN2xTSWdIdz0",
@@ -11633,9 +11644,9 @@
           "description_en": "",
           "description_zh": "",
           "price": {
-            "amount": "9.25",
+            "amount": "9.75",
             "currency": "USD",
-            "display": "$9.25"
+            "display": "$9.75"
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVEUxTWpFMk5nRUVRbXh2WWdBPS0tc2I2bGQvQzdnTjNMQ2ExMnRQTVZSY1FRYmNvLzZHSEw1d29GVzIwRGtzYz0",
@@ -11711,9 +11722,9 @@
           "description_en": "",
           "description_zh": "",
           "price": {
-            "amount": "7.99",
+            "amount": "8.49",
             "currency": "USD",
-            "display": "$7.99"
+            "display": "$8.49"
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVE0zTlRrek5RRUVRbXh2WWdBPS0tdGNIRERHR1dPbmVLQzY0OEpoanhWWGFKMWVLTnZhcFpKVzdMalBTSDRCYz0",
@@ -11737,9 +11748,9 @@
           "description_en": "",
           "description_zh": "",
           "price": {
-            "amount": "7.00",
+            "amount": "7.50",
             "currency": "USD",
-            "display": "$7.00"
+            "display": "$7.50"
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVE01TWpVMU1nRUVRbXh2WWdBPS0tMVRYcElLYUwvdkh5S0d6Zk1FRXdCZURLc05qQnFyZklkQzNXREdaMFlWcz0",
@@ -11780,12 +11791,33 @@
           ],
           "option_groups": [],
           "sizes": []
+        },
+        {
+          "id": "9329055",
+          "description_en": "",
+          "description_zh": "",
+          "image": {
+            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl3TlRVME13RUVRbXh2WWdBPS0tUFlqSm1SUjZUL1BZOTdZS3NLaVl5blRjUnBQVFp0N1ozbExlcEMrallnbz0",
+            "local_path": "images/sync/9329055.jpg",
+            "width": 992,
+            "height": 722
+          },
+          "option_groups": [],
+          "sizes": [],
+          "order": 14,
+          "name_en": "pistachio egg waffle",
+          "name_zh": "开心果鸡蛋仔",
+          "price": {
+            "amount": "9.25",
+            "currency": "USD",
+            "display": "$9.25"
+          }
         }
       ]
     },
     {
       "id": "159353",
-      "order": 12,
+      "order": 13,
       "name_en": "Toppings",
       "name_zh": "小料",
       "items": [

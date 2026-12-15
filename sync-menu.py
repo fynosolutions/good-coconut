@@ -57,6 +57,14 @@ def live_menu(url):
     return cats, meals
 
 
+# our own photos by item name, from both shops: a new item that the other shop already sells reuses its photo (2026-12-15)
+OWN = {}
+for file, _ in STORES:
+    for c in json.load(open(os.path.join(ROOT, file), encoding='utf8'))['categories']:
+        for it in c['items']:
+            if it['image'].get('own'):
+                OWN.setdefault(it['name_en'].strip().lower(), it['image'])
+
 for file, key in STORES:
     path = os.path.join(ROOT, file)
     old = json.load(open(path, encoding='utf8'))
@@ -89,6 +97,9 @@ for file, key in STORES:
                 it = {'id': rec.get('id') or f'{cid}-{n}', 'description_en': li['description_en'], 'description_zh': rec.get('zh_desc', ''),
                       'image': {'source_url': '', 'local_path': '', 'width': 0, 'height': 0}, 'option_groups': [], 'sizes': []}
                 log.append(f'+ item {c["name_en"]} / {k} {li["price_display"]}')
+                if k in OWN:
+                    it['image'] = json.loads(json.dumps(OWN[k]))
+                    log.append(f'  own photo reused {k}')
             it.update(order=n, name_en=li['name_en'], name_zh=li['name_zh'])
             if not it.get('points'):     # points items show "100 pts" on Chowbus; keep their saved listing
                 it['price'] = {'amount': li['amount'], 'currency': 'USD', 'display': li['price_display']}
