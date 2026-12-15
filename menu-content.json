@@ -10217,9 +10217,10 @@
           "description_zh": "",
           "image": {
             "source_url": "",
-            "local_path": "",
-            "width": 0,
-            "height": 0
+            "local_path": "images/own/pudding-matcha-red-bean.webp",
+            "width": 1254,
+            "height": 1254,
+            "own": true
           },
           "option_groups": [],
           "sizes": [],

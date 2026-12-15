@@ -671,6 +671,14 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-matcha-red-bean.webp": {
+  "h": 1254,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-matcha-red-bean-480.webp",
+   "960": "/assets/opt/menu/own/pudding-matcha-red-bean-960.webp"
+  },
+  "w": 1254
+ },
  "/assets/menu/own/pudding-original-v2.webp": {
   "h": 1000,
   "sizes": {
