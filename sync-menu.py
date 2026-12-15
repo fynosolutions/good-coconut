@@ -118,6 +118,13 @@ for file, key in STORES:
             elif not li['image_url'] and it['image'].get('local_path'):
                 it['image'] = {'source_url': '', 'local_path': '', 'width': 0, 'height': 0}
             items.append(it)
+        # items we added by hand because Chowbus hides them from online ordering (2026-12-15): keep until Chowbus shows them
+        seen = {i['name_en'].strip().lower() for i in items}
+        for it in (prev_cat or {}).get('items', []):
+            if it.get('manual') and it['name_en'].strip().lower() not in seen:
+                it['order'] = len(items) + 1
+                items.append(it)
+                log.append(f'  kept manual {it["name_en"]}')
         out.append({'id': cid, 'order': order + 1, 'name_en': c['name_en'], 'name_zh': c['name_zh'], 'items': items})
     live_names = {(c['name_en'], it['name_en'].strip().lower()) for c in out for it in c['items']}
     for (cn, k) in old_item_in:

@@ -8083,6 +8083,29 @@
             "currency": "USD",
             "display": "$14.99⁺"
           }
+        },
+        {
+          "id": "9494414",
+          "description_en": "",
+          "description_zh": "",
+          "image": {
+            "source_url": "",
+            "local_path": "images/own/pudding-matcha-red-bean.webp",
+            "width": 1254,
+            "height": 1254,
+            "own": true
+          },
+          "option_groups": [],
+          "sizes": [],
+          "order": 19,
+          "name_en": "matcha red bean coconut pudding",
+          "name_zh": "抹茶红豆椰奶布丁",
+          "price": {
+            "amount": "11.99",
+            "currency": "USD",
+            "display": "$11.99⁺"
+          },
+          "manual": true
         }
       ]
     },
