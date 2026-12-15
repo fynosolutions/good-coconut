@@ -1183,6 +1183,14 @@
   },
   "w": 1483
  },
+ "/assets/menu/own/topping-iced-water-cup-v2.webp": {
+  "h": 1920,
+  "sizes": {
+   "480": "/assets/opt/menu/own/topping-iced-water-cup-v2-480.webp",
+   "960": "/assets/opt/menu/own/topping-iced-water-cup-v2-960.webp"
+  },
+  "w": 1483
+ },
  "/assets/menu/own/topping-iced-water-cup.webp": {
   "h": 1920,
   "sizes": {
@@ -1204,6 +1212,14 @@
   "sizes": {
    "480": "/assets/opt/menu/own/topping-osmanthus-jelly-480.webp",
    "960": "/assets/opt/menu/own/topping-osmanthus-jelly-960.webp"
+  },
+  "w": 1483
+ },
+ "/assets/menu/own/topping-taro-paste.webp": {
+  "h": 1920,
+  "sizes": {
+   "480": "/assets/opt/menu/own/topping-taro-paste-480.webp",
+   "960": "/assets/opt/menu/own/topping-taro-paste-960.webp"
   },
   "w": 1483
  },
@@ -1236,6 +1252,14 @@
   "sizes": {
    "480": "/assets/opt/menu/own/valueset-latte-480.webp",
    "960": "/assets/opt/menu/own/valueset-latte-960.webp"
+  },
+  "w": 1200
+ },
+ "/assets/menu/own/valueset-redbean-v2.webp": {
+  "h": 900,
+  "sizes": {
+   "480": "/assets/opt/menu/own/valueset-redbean-v2-480.webp",
+   "960": "/assets/opt/menu/own/valueset-redbean-v2-960.webp"
   },
   "w": 1200
  },

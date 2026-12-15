@@ -12,8 +12,79 @@
   "content_policy": "保留源站全部商品和原始中英文；不导出库存及售罄状态；不补写缺失内容。",
   "categories": [
     {
-      "id": "332149",
+      "id": "337203",
       "order": 1,
+      "name_en": "Creamy Corn Series",
+      "name_zh": "奶香玉米系列",
+      "items": [
+        {
+          "id": "9457476",
+          "description_en": "",
+          "description_zh": "",
+          "image": {
+            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl3T0RjMk53RUVRbXh2WWdBPS0tcWYvMFgwOUhON2d3c1VEdzFnSEd5OHFUdDRQbFpuZkhuOFo1RVZUVDVMaz0",
+            "local_path": "images/sync/9457476.jpg",
+            "width": 976,
+            "height": 976
+          },
+          "option_groups": [],
+          "sizes": [],
+          "order": 1,
+          "name_en": "goldencorn",
+          "name_zh": "金牌奶香玉米",
+          "price": {
+            "amount": "6.49",
+            "currency": "USD",
+            "display": "$6.49⁺"
+          }
+        },
+        {
+          "id": "9457480",
+          "description_en": "",
+          "description_zh": "",
+          "image": {
+            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl3T0RjMk9RRUVRbXh2WWdBPS0tNmFKdVEzeWp2RFN6NFVzNDYwRkJYT1FuS20wNlllMUpiRFlkV3RST1Y3Yz0",
+            "local_path": "images/sync/9457480.jpg",
+            "width": 976,
+            "height": 976
+          },
+          "option_groups": [],
+          "sizes": [],
+          "order": 2,
+          "name_en": "jasmine corn",
+          "name_zh": "茉香玉米露",
+          "price": {
+            "amount": "6.39",
+            "currency": "USD",
+            "display": "$6.39⁺"
+          }
+        },
+        {
+          "id": "9457484",
+          "description_en": "",
+          "description_zh": "",
+          "image": {
+            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl3T0RjM01RRUVRbXh2WWdBPS0tVFlGcFBDWDdCMzVrUzZKeStTdUkvOTdwN1dGUWJLU3M1aUxWVkgvUzNBQT0",
+            "local_path": "images/sync/9457484.jpg",
+            "width": 1074,
+            "height": 1074
+          },
+          "option_groups": [],
+          "sizes": [],
+          "order": 3,
+          "name_en": "corn matcha",
+          "name_zh": "玉米抹茶",
+          "price": {
+            "amount": "6.95",
+            "currency": "USD",
+            "display": "$6.95⁺"
+          }
+        }
+      ]
+    },
+    {
+      "id": "332149",
+      "order": 2,
       "name_en": "Persimmon Seasonal Specials",
       "name_zh": "柿子季节限定",
       "items": [
@@ -147,7 +218,7 @@
     },
     {
       "id": "156000",
-      "order": 2,
+      "order": 3,
       "name_en": "Top Seller",
       "name_zh": "人气热卖",
       "items": [
@@ -239,7 +310,7 @@
     },
     {
       "id": "156001",
-      "order": 3,
+      "order": 4,
       "name_en": "Special Coconut Milk",
       "name_zh": "特调椰奶系列",
       "items": [
@@ -2357,7 +2428,7 @@
     },
     {
       "id": "156003",
-      "order": 4,
+      "order": 5,
       "name_en": "Signature Latte / Tea",
       "name_zh": "特调椰咖/椰茶",
       "items": [
@@ -4629,7 +4700,7 @@
     },
     {
       "id": "156002",
-      "order": 5,
+      "order": 6,
       "name_en": "Special Coconut Refresher",
       "name_zh": "特调鲜椰水",
       "items": [
@@ -5821,7 +5892,7 @@
     },
     {
       "id": "261720",
-      "order": 6,
+      "order": 7,
       "name_en": "Licious Slush",
       "name_zh": "特调冰沙系列",
       "items": [
@@ -6786,7 +6857,7 @@
     },
     {
       "id": "156004",
-      "order": 7,
+      "order": 8,
       "name_en": "Coconut Pudding",
       "name_zh": "椰奶冻系列",
       "items": [
@@ -10243,7 +10314,7 @@
     },
     {
       "id": "196851",
-      "order": 8,
+      "order": 9,
       "name_en": "Handmade Desserts",
       "name_zh": "手工甜品",
       "items": [
@@ -10275,7 +10346,7 @@
     },
     {
       "id": "231998",
-      "order": 9,
+      "order": 10,
       "name_en": "Value Set",
       "name_zh": "超值套餐",
       "items": [
@@ -10590,7 +10661,7 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVFl4TVRjMk9BRUVRbXh2WWdBPS0tRmpzRFRZR2tlVTc2NEhhZnNIMStaNFU4RkRYODZpUjNSNDRjK3BvS1FaOD0",
-            "local_path": "images/own/valueset-redbean.webp",
+            "local_path": "images/own/valueset-redbean-v2.webp",
             "width": 1200,
             "height": 900,
             "own": true
@@ -11295,7 +11366,7 @@
     },
     {
       "id": "240735",
-      "order": 10,
+      "order": 11,
       "name_en": "Milk Tea",
       "name_zh": "奶茶",
       "items": [
@@ -11319,77 +11390,6 @@
             "amount": "5.35",
             "currency": "USD",
             "display": "$5.35⁺"
-          }
-        }
-      ]
-    },
-    {
-      "id": "337203",
-      "order": 11,
-      "name_en": "Creamy Corn Series",
-      "name_zh": "奶香玉米系列",
-      "items": [
-        {
-          "id": "9457476",
-          "description_en": "",
-          "description_zh": "",
-          "image": {
-            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl3T0RjMk53RUVRbXh2WWdBPS0tcWYvMFgwOUhON2d3c1VEdzFnSEd5OHFUdDRQbFpuZkhuOFo1RVZUVDVMaz0",
-            "local_path": "images/sync/9457476.jpg",
-            "width": 976,
-            "height": 976
-          },
-          "option_groups": [],
-          "sizes": [],
-          "order": 1,
-          "name_en": "goldencorn",
-          "name_zh": "金牌奶香玉米",
-          "price": {
-            "amount": "6.49",
-            "currency": "USD",
-            "display": "$6.49⁺"
-          }
-        },
-        {
-          "id": "9457480",
-          "description_en": "",
-          "description_zh": "",
-          "image": {
-            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl3T0RjMk9RRUVRbXh2WWdBPS0tNmFKdVEzeWp2RFN6NFVzNDYwRkJYT1FuS20wNlllMUpiRFlkV3RST1Y3Yz0",
-            "local_path": "images/sync/9457480.jpg",
-            "width": 976,
-            "height": 976
-          },
-          "option_groups": [],
-          "sizes": [],
-          "order": 2,
-          "name_en": "jasmine corn",
-          "name_zh": "茉香玉米露",
-          "price": {
-            "amount": "6.39",
-            "currency": "USD",
-            "display": "$6.39⁺"
-          }
-        },
-        {
-          "id": "9457484",
-          "description_en": "",
-          "description_zh": "",
-          "image": {
-            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl3T0RjM01RRUVRbXh2WWdBPS0tVFlGcFBDWDdCMzVrUzZKeStTdUkvOTdwN1dGUWJLU3M1aUxWVkgvUzNBQT0",
-            "local_path": "images/sync/9457484.jpg",
-            "width": 1074,
-            "height": 1074
-          },
-          "option_groups": [],
-          "sizes": [],
-          "order": 3,
-          "name_en": "corn matcha",
-          "name_zh": "玉米抹茶",
-          "price": {
-            "amount": "6.95",
-            "currency": "USD",
-            "display": "$6.95⁺"
           }
         }
       ]
@@ -12022,9 +12022,10 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhORFEzTWpReU13RUVRbXh2WWdBPS0tMUJEVFZ4TGtYRmdyMlFiNFNRVXZSWWdWMWJ3VWp3OWtpR3dsRjhRbHpRND0",
-            "local_path": "images/taro-paste-2f7d555c.jpg",
+            "local_path": "images/own/topping-taro-paste.webp",
             "width": 1483,
-            "height": 1920
+            "height": 1920,
+            "own": true
           },
           "sizes_from_description": [],
           "quality_notes": [
@@ -12151,7 +12152,7 @@
           },
           "image": {
             "source_url": "",
-            "local_path": "images/own/topping-iced-water-cup.webp",
+            "local_path": "images/own/topping-iced-water-cup-v2.webp",
             "width": 1483,
             "height": 1920,
             "own": true

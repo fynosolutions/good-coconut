@@ -26,7 +26,7 @@ const categoryIntro={
  'Point Redemption':'Use your points for a little coconut happiness. Redeem on Chowbus.'
 };
 // The seasonal category (persimmon, 2026-11) is shown first and highlighted in brand blue.
-const seasonal=c=>/persimmon|seasonal/i.test(c.name_en);
+const seasonal=c=>/persimmon|seasonal|corn series/i.test(c.name_en);  // corn series joins the seasonal block (owner 2026-12-15)
 function details(item){
  return `<div class="menu-description">${item.description_en?`<p>${esc(item.description_en)}</p>`:''}${item.description_zh?`<p lang="zh">${esc(item.description_zh)}</p>`:''}</div>${item.option_groups.length?`<div class="menu-options">${item.option_groups.map(g=>`<details><summary>${esc(title(g.name_en))} <span lang="zh">${esc(g.name_zh)}</span></summary><ul>${g.options.map(o=>`<li><span>${esc(o.name_en)}${o.name_zh?` <span lang="zh">${esc(o.name_zh)}</span>`:''}</span>${Number(o.price_adjustment.amount)!==0?`<span class="option-price">+$${Number(o.price_adjustment.amount).toFixed(2)}</span>`:''}</li>`).join('')}</ul></details>`).join('')}</div>`:''}`;
 }

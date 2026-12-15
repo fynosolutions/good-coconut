@@ -13,6 +13,7 @@ DRY = '--dry' in sys.argv
 STORES = [('menu-content.json', 'flushing'), ('menu-wall-street.json', 'wall-street')]
 UA = {'User-Agent': 'Mozilla/5.0'}
 FIRST = re.compile(r'persimmon|seasonal', re.I)
+CORN = re.compile(r'corn series', re.I)
 
 
 def fetch(url):
@@ -75,7 +76,8 @@ for file, key in STORES:
     for c in old['categories']:
         for it in c['items']:
             old_item.setdefault(it['name_en'].strip().lower(), it)
-    cats.sort(key=lambda c: 0 if FIRST.search(c['name_en']) else 1)   # stable: the seasonal category moves to the front
+    # stable: corn series first, then the seasonal category, then Chowbus order (owner request 2026-12-15: corn above persimmon)
+    cats.sort(key=lambda c: 0 if CORN.search(c['name_en']) else (1 if FIRST.search(c['name_en']) else 2))
     out, log = [], []
     for order, c in enumerate(cats):
         prev_cat = old_cat.get(c['name_en'])
