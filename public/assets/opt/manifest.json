@@ -551,6 +551,14 @@
   },
   "w": 900
  },
+ "/assets/menu/own/egg-waffle-pistachio.webp": {
+  "h": 900,
+  "sizes": {
+   "480": "/assets/opt/menu/own/egg-waffle-pistachio-480.webp",
+   "900": "/assets/opt/menu/own/egg-waffle-pistachio-960.webp"
+  },
+  "w": 900
+ },
  "/assets/menu/own/egg-waffle-pumpkin.webp": {
   "h": 900,
   "sizes": {

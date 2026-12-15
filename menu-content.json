@@ -11801,9 +11801,10 @@
           "description_zh": "",
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl3TlRVME13RUVRbXh2WWdBPS0tUFlqSm1SUjZUL1BZOTdZS3NLaVl5blRjUnBQVFp0N1ozbExlcEMrallnbz0",
-            "local_path": "images/sync/9329055.jpg",
-            "width": 992,
-            "height": 722
+            "local_path": "images/own/egg-waffle-pistachio.webp",
+            "width": 900,
+            "height": 900,
+            "own": true
           },
           "option_groups": [],
           "sizes": [],
