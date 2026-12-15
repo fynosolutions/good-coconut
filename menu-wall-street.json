@@ -9831,10 +9831,11 @@
             "display": "$0.79⁺"
           },
           "image": {
-            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakV6T1RnMk5nRUVRbXh2WWdBPS0tMXY0cjF5Z09rVkNzUXNtcFI0c1F3c2V0SjdyTXNOZXZFaEtseHc5QVFSTT0",
-            "local_path": "images/wall-street/7801242.jpg",
-            "width": 1020,
-            "height": 1020
+            "source_url": "",
+            "local_path": "images/coconut-pudding-3d16a9a7.jpg",
+            "width": 1483,
+            "height": 1920,
+            "own": true
           },
           "option_groups": [
             {
