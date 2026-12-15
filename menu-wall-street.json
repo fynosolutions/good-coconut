@@ -223,9 +223,10 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVFl5TlRNMk9RRUVRbXh2WWdBPS0tSGF4ck9ncHR5MTdCSFZ4dkN2Mi9Lck1hWHIyUklZT3cwSmY5Qld2a2ovOD0",
-            "local_path": "images/wall-street/7801291.jpg",
-            "width": 485,
-            "height": 485
+            "local_path": "images/own/menu-himalyas-snowball.webp",
+            "width": 1200,
+            "height": 900,
+            "own": true
           },
           "option_groups": [],
           "sizes": []

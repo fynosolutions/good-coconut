@@ -615,6 +615,14 @@
   },
   "w": 1200
  },
+ "/assets/menu/own/menu-himalyas-snowball.webp": {
+  "h": 900,
+  "sizes": {
+   "480": "/assets/opt/menu/own/menu-himalyas-snowball-480.webp",
+   "960": "/assets/opt/menu/own/menu-himalyas-snowball-960.webp"
+  },
+  "w": 1200
+ },
  "/assets/menu/own/menu-hong-kong-milk-tea.webp": {
   "h": 900,
   "sizes": {
