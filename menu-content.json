@@ -1458,9 +1458,10 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhORGswTVRVMk5nRUVRbXh2WWdBPS0tUUQySklYbjNhWFVabTBMOGlFc3BIN2NxVi93R1JPNVZveFRSdGpBNGNibz0",
-            "local_path": "images/red-bean-coconut-5fdff230.jpg",
-            "width": 485,
-            "height": 485
+            "local_path": "images/own/menu-red-bean-coconut.webp",
+            "width": 1200,
+            "height": 900,
+            "own": true
           },
           "sizes_from_description": [],
           "quality_notes": [],
@@ -1790,9 +1791,10 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhORGswTVRVMk9BRUVRbXh2WWdBPS0tSnRVZ3pzRlNFYUs5RUlNWnpkQWRHUUtUVmNJSzI1a1ZGSzhIM2lhMTVQZz0",
-            "local_path": "images/matcha-red-bean-coconut-22bc7855.jpg",
-            "width": 485,
-            "height": 485
+            "local_path": "images/own/menu-matcha-red-bean-coconut.webp",
+            "width": 1200,
+            "height": 900,
+            "own": true
           },
           "sizes_from_description": [],
           "quality_notes": [],
@@ -6033,9 +6035,10 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhORGswTVRVNE5BRUVRbXh2WWdBPS0tMU5NRG41T1VtRE1uMmVpb3l0eVBOaUJFZ2dVM2U0aHZZdCtRL1JEczg0ND0",
-            "local_path": "images/red-bean-licious-56fa3dfd.jpg",
-            "width": 485,
-            "height": 485
+            "local_path": "images/own/menu-red-bean-licious.webp",
+            "width": 1200,
+            "height": 900,
+            "own": true
           },
           "sizes_from_description": [],
           "quality_notes": [],
@@ -6230,9 +6233,10 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhORGswTVRVNE1nRUVRbXh2WWdBPS0tOGVnOGp3QmIwcjM1dDIwVHVOS2pScUVvL25iVFZlMjlCbkRZTWJYWk5zST0",
-            "local_path": "images/mango-licious-a2a06b9f.jpg",
-            "width": 485,
-            "height": 485
+            "local_path": "images/own/menu-mango-licious.webp",
+            "width": 1200,
+            "height": 900,
+            "own": true
           },
           "sizes_from_description": [],
           "quality_notes": [],
@@ -6595,9 +6599,10 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVGt3TnprNE53RUVRbXh2WWdBPS0tbFJ1L0g2cXFyVkVHcHJXZWxRQmdXdSt3VDBJNk94Z2ZURW5aTkc4ZWZ0ST0",
-            "local_path": "images/coconut-ocean-smoothie-76384ce0.jpg",
-            "width": 1155,
-            "height": 1732
+            "local_path": "images/own/menu-coconut-ocean-smoothie.webp",
+            "width": 1200,
+            "height": 900,
+            "own": true
           },
           "sizes_from_description": [],
           "quality_notes": [],
@@ -10255,9 +10260,10 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVFF4TkRVM05RRUVRbXh2WWdBPS0tc2k3YzZpeXdlZE9EOU9lRFRuRGRja1pYQW1OelVrZEVKdjA0enNBeTg1OD0",
-            "local_path": "images/taro-himalayas-chilled-bowl-3ed8e063.png",
-            "width": 485,
-            "height": 485
+            "local_path": "images/own/menu-taro-himalayas-chilled-bowl.webp",
+            "width": 1200,
+            "height": 900,
+            "own": true
           },
           "sizes_from_description": [],
           "quality_notes": [],
@@ -11298,9 +11304,9 @@
           "description_zh": "",
           "image": {
             "source_url": "",
-            "local_path": "images/own/hong-kong-milk-tea.jpg",
-            "width": 1191,
-            "height": 1191,
+            "local_path": "images/own/menu-hong-kong-milk-tea.webp",
+            "width": 1200,
+            "height": 900,
             "own": true
           },
           "option_groups": [],

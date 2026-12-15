@@ -591,6 +591,78 @@
   },
   "w": 1191
  },
+ "/assets/menu/own/menu-bubble-milk-tea.webp": {
+  "h": 900,
+  "sizes": {
+   "480": "/assets/opt/menu/own/menu-bubble-milk-tea-480.webp",
+   "960": "/assets/opt/menu/own/menu-bubble-milk-tea-960.webp"
+  },
+  "w": 1200
+ },
+ "/assets/menu/own/menu-coconut-ocean-smoothie.webp": {
+  "h": 900,
+  "sizes": {
+   "480": "/assets/opt/menu/own/menu-coconut-ocean-smoothie-480.webp",
+   "960": "/assets/opt/menu/own/menu-coconut-ocean-smoothie-960.webp"
+  },
+  "w": 1200
+ },
+ "/assets/menu/own/menu-coconut-shaved-snow.webp": {
+  "h": 900,
+  "sizes": {
+   "480": "/assets/opt/menu/own/menu-coconut-shaved-snow-480.webp",
+   "960": "/assets/opt/menu/own/menu-coconut-shaved-snow-960.webp"
+  },
+  "w": 1200
+ },
+ "/assets/menu/own/menu-hong-kong-milk-tea.webp": {
+  "h": 900,
+  "sizes": {
+   "480": "/assets/opt/menu/own/menu-hong-kong-milk-tea-480.webp",
+   "960": "/assets/opt/menu/own/menu-hong-kong-milk-tea-960.webp"
+  },
+  "w": 1200
+ },
+ "/assets/menu/own/menu-mango-licious.webp": {
+  "h": 900,
+  "sizes": {
+   "480": "/assets/opt/menu/own/menu-mango-licious-480.webp",
+   "960": "/assets/opt/menu/own/menu-mango-licious-960.webp"
+  },
+  "w": 1200
+ },
+ "/assets/menu/own/menu-matcha-red-bean-coconut.webp": {
+  "h": 900,
+  "sizes": {
+   "480": "/assets/opt/menu/own/menu-matcha-red-bean-coconut-480.webp",
+   "960": "/assets/opt/menu/own/menu-matcha-red-bean-coconut-960.webp"
+  },
+  "w": 1200
+ },
+ "/assets/menu/own/menu-red-bean-coconut.webp": {
+  "h": 900,
+  "sizes": {
+   "480": "/assets/opt/menu/own/menu-red-bean-coconut-480.webp",
+   "960": "/assets/opt/menu/own/menu-red-bean-coconut-960.webp"
+  },
+  "w": 1200
+ },
+ "/assets/menu/own/menu-red-bean-licious.webp": {
+  "h": 900,
+  "sizes": {
+   "480": "/assets/opt/menu/own/menu-red-bean-licious-480.webp",
+   "960": "/assets/opt/menu/own/menu-red-bean-licious-960.webp"
+  },
+  "w": 1200
+ },
+ "/assets/menu/own/menu-taro-himalayas-chilled-bowl.webp": {
+  "h": 900,
+  "sizes": {
+   "480": "/assets/opt/menu/own/menu-taro-himalayas-chilled-bowl-480.webp",
+   "960": "/assets/opt/menu/own/menu-taro-himalayas-chilled-bowl-960.webp"
+  },
+  "w": 1200
+ },
  "/assets/menu/own/pudding-black-sesame-v3.webp": {
   "h": 1000,
   "sizes": {
