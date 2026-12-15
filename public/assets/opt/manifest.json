@@ -591,6 +591,14 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-dragon-fruit-v2.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-dragon-fruit-v2-480.webp",
+   "960": "/assets/opt/menu/own/pudding-dragon-fruit-v2-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-dragon-fruit.webp": {
   "h": 1000,
   "sizes": {
@@ -604,6 +612,14 @@
   "sizes": {
    "480": "/assets/opt/menu/own/pudding-dubai-chocolate-480.webp",
    "960": "/assets/opt/menu/own/pudding-dubai-chocolate-960.webp"
+  },
+  "w": 1000
+ },
+ "/assets/menu/own/pudding-durian-v2.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-durian-v2-480.webp",
+   "960": "/assets/opt/menu/own/pudding-durian-v2-960.webp"
   },
   "w": 1000
  },
@@ -623,6 +639,14 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-mango-puree-v2.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-mango-puree-v2-480.webp",
+   "960": "/assets/opt/menu/own/pudding-mango-puree-v2-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-mango-puree.webp": {
   "h": 1000,
   "sizes": {
@@ -631,11 +655,27 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-mango-v2.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-mango-v2-480.webp",
+   "960": "/assets/opt/menu/own/pudding-mango-v2-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-mango.webp": {
   "h": 1000,
   "sizes": {
    "480": "/assets/opt/menu/own/pudding-mango-480.webp",
    "960": "/assets/opt/menu/own/pudding-mango-960.webp"
+  },
+  "w": 1000
+ },
+ "/assets/menu/own/pudding-original-v2.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-original-v2-480.webp",
+   "960": "/assets/opt/menu/own/pudding-original-v2-960.webp"
   },
   "w": 1000
  },
@@ -671,11 +711,27 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-pineapple-v2.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-pineapple-v2-480.webp",
+   "960": "/assets/opt/menu/own/pudding-pineapple-v2-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-pineapple.webp": {
   "h": 1000,
   "sizes": {
    "480": "/assets/opt/menu/own/pudding-pineapple-480.webp",
    "960": "/assets/opt/menu/own/pudding-pineapple-960.webp"
+  },
+  "w": 1000
+ },
+ "/assets/menu/own/pudding-strawberry-puree-v2.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-strawberry-puree-v2-480.webp",
+   "960": "/assets/opt/menu/own/pudding-strawberry-puree-v2-960.webp"
   },
   "w": 1000
  },
@@ -687,6 +743,14 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-strawberry-v2.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-strawberry-v2-480.webp",
+   "960": "/assets/opt/menu/own/pudding-strawberry-v2-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-strawberry.webp": {
   "h": 1000,
   "sizes": {
@@ -695,11 +759,27 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-super-berry-v2.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-super-berry-v2-480.webp",
+   "960": "/assets/opt/menu/own/pudding-super-berry-v2-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-super-berry.webp": {
   "h": 1000,
   "sizes": {
    "480": "/assets/opt/menu/own/pudding-super-berry-480.webp",
    "960": "/assets/opt/menu/own/pudding-super-berry-960.webp"
+  },
+  "w": 1000
+ },
+ "/assets/menu/own/pudding-taro-v2.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-taro-v2-480.webp",
+   "960": "/assets/opt/menu/own/pudding-taro-v2-960.webp"
   },
   "w": 1000
  },
@@ -972,6 +1052,38 @@
   "sizes": {
    "480": "/assets/opt/menu/sync/9247149-480.webp",
    "960": "/assets/opt/menu/sync/9247149-960.webp"
+  },
+  "w": 1074
+ },
+ "/assets/menu/sync/9329055.jpg": {
+  "h": 722,
+  "sizes": {
+   "480": "/assets/opt/menu/sync/9329055-480.webp",
+   "960": "/assets/opt/menu/sync/9329055-960.webp"
+  },
+  "w": 992
+ },
+ "/assets/menu/sync/9457476.jpg": {
+  "h": 976,
+  "sizes": {
+   "480": "/assets/opt/menu/sync/9457476-480.webp",
+   "960": "/assets/opt/menu/sync/9457476-960.webp"
+  },
+  "w": 976
+ },
+ "/assets/menu/sync/9457480.jpg": {
+  "h": 976,
+  "sizes": {
+   "480": "/assets/opt/menu/sync/9457480-480.webp",
+   "960": "/assets/opt/menu/sync/9457480-960.webp"
+  },
+  "w": 976
+ },
+ "/assets/menu/sync/9457484.jpg": {
+  "h": 1074,
+  "sizes": {
+   "480": "/assets/opt/menu/sync/9457484-480.webp",
+   "960": "/assets/opt/menu/sync/9457484-960.webp"
   },
   "w": 1074
  },
@@ -1580,6 +1692,54 @@
   "sizes": {
    "480": "/assets/opt/menu/wall-street/9250395-480.webp",
    "960": "/assets/opt/menu/wall-street/9250395-960.webp"
+  },
+  "w": 1074
+ },
+ "/assets/menu/wall-street/9329050.jpg": {
+  "h": 722,
+  "sizes": {
+   "480": "/assets/opt/menu/wall-street/9329050-480.webp",
+   "960": "/assets/opt/menu/wall-street/9329050-960.webp"
+  },
+  "w": 992
+ },
+ "/assets/menu/wall-street/9400438.jpg": {
+  "h": 1254,
+  "sizes": {
+   "480": "/assets/opt/menu/wall-street/9400438-480.webp",
+   "960": "/assets/opt/menu/wall-street/9400438-960.webp"
+  },
+  "w": 1254
+ },
+ "/assets/menu/wall-street/9400442.jpg": {
+  "h": 1254,
+  "sizes": {
+   "480": "/assets/opt/menu/wall-street/9400442-480.webp",
+   "960": "/assets/opt/menu/wall-street/9400442-960.webp"
+  },
+  "w": 1254
+ },
+ "/assets/menu/wall-street/9456717.jpg": {
+  "h": 976,
+  "sizes": {
+   "480": "/assets/opt/menu/wall-street/9456717-480.webp",
+   "960": "/assets/opt/menu/wall-street/9456717-960.webp"
+  },
+  "w": 976
+ },
+ "/assets/menu/wall-street/9456721.jpg": {
+  "h": 976,
+  "sizes": {
+   "480": "/assets/opt/menu/wall-street/9456721-480.webp",
+   "960": "/assets/opt/menu/wall-street/9456721-960.webp"
+  },
+  "w": 976
+ },
+ "/assets/menu/wall-street/9456725.jpg": {
+  "h": 1074,
+  "sizes": {
+   "480": "/assets/opt/menu/wall-street/9456725-480.webp",
+   "960": "/assets/opt/menu/wall-street/9456725-960.webp"
   },
   "w": 1074
  },

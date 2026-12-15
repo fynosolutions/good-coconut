@@ -5681,7 +5681,7 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVFl5TlRZME5BRUVRbXh2WWdBPS0tcjl6RnRWanBqVzY1ckRLeWR6Q0tlYmo3NnRKNXF2a2ZTdE1rUGVLc01WND0",
-            "local_path": "images/own/pudding-original.webp",
+            "local_path": "images/own/pudding-original-v2.webp",
             "width": 1000,
             "height": 1000,
             "own": true
@@ -5859,7 +5859,7 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVFl5TlRZME53RUVRbXh2WWdBPS0tS0NCQ2hsZC9kcURUUlJINE5aSnZpc2xHK1NQRWlwY2NIaDVvNHgxR29Ycz0",
-            "local_path": "images/own/pudding-taro.webp",
+            "local_path": "images/own/pudding-taro-v2.webp",
             "width": 1000,
             "height": 1000,
             "own": true
@@ -6513,7 +6513,7 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVFl5TlRZMU13RUVRbXh2WWdBPS0tcWNkaFUzMGo0KzI4SEtDRWtocXZhdExaUUIxbWxFSG1Lb04vVnRGYVBubz0",
-            "local_path": "images/own/pudding-durian.webp",
+            "local_path": "images/own/pudding-durian-v2.webp",
             "width": 1000,
             "height": 1000,
             "own": true
@@ -6691,7 +6691,7 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVFl5TlRZMU53RUVRbXh2WWdBPS0tSDIrUVpnblExd0JPbFpsSGNBM2NwWjQzUFRSZ291dTZtMnBLMGp5cHFsVT0",
-            "local_path": "images/own/pudding-strawberry.webp",
+            "local_path": "images/own/pudding-strawberry-v2.webp",
             "width": 1000,
             "height": 1000,
             "own": true
@@ -6869,7 +6869,7 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVGs1TmprNE1nRUVRbXh2WWdBPS0tMUNvTFVjL24vSTdqYlJHdXYyN3pLTXhBdWs0MFFYcythQkprU2IrcnljOD0",
-            "local_path": "images/own/pudding-pineapple.webp",
+            "local_path": "images/own/pudding-pineapple-v2.webp",
             "width": 1000,
             "height": 1000,
             "own": true
@@ -7225,7 +7225,7 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVFl5TlRZMk53RUVRbXh2WWdBPS0tbTBiR1lhTkJtcDhSNVZoazFsV1Y5MzZibTRkMHZ6WUF5Vk1YYVJFU0xFQT0",
-            "local_path": "images/own/pudding-super-berry.webp",
+            "local_path": "images/own/pudding-super-berry-v2.webp",
             "width": 1000,
             "height": 1000,
             "own": true
@@ -7403,7 +7403,7 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVFl5TlRZM01RRUVRbXh2WWdBPS0tTVJYdHl3RXdNVFpBQlUyRXkzZnAzdlBnUWJmQjN6bVhMaDVSMEtNOVZXOD0",
-            "local_path": "images/own/pudding-mango-puree.webp",
+            "local_path": "images/own/pudding-mango-puree-v2.webp",
             "width": 1000,
             "height": 1000,
             "own": true
@@ -7561,7 +7561,7 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVFl5TlRZM013RUVRbXh2WWdBPS0tMnIrNHNOMlo2b0ErUTgwWEEvL3J6VllHTTVCSnVvVWpzcmIzK2hSNFJxVT0",
-            "local_path": "images/own/pudding-strawberry-puree.webp",
+            "local_path": "images/own/pudding-strawberry-puree-v2.webp",
             "width": 1000,
             "height": 1000,
             "own": true
@@ -7719,7 +7719,7 @@
           },
           "image": {
             "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVFl5TlRZM05RRUVRbXh2WWdBPS0temRsWklUeHQwUnhYblNEVEhQbFZVQ1ZKdjBuNC9XWElCcFhQRm5DajBQST0",
-            "local_path": "images/own/pudding-mango.webp",
+            "local_path": "images/own/pudding-mango-v2.webp",
             "width": 1000,
             "height": 1000,
             "own": true
