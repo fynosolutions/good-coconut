@@ -591,6 +591,14 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-black-sesame-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-black-sesame-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-black-sesame-v4-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-black-sesame.webp": {
   "h": 1000,
   "sizes": {
@@ -615,6 +623,14 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-dragon-fruit-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-dragon-fruit-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-dragon-fruit-v4-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-dragon-fruit.webp": {
   "h": 1000,
   "sizes": {
@@ -628,6 +644,14 @@
   "sizes": {
    "480": "/assets/opt/menu/own/pudding-dubai-chocolate-v3-480.webp",
    "960": "/assets/opt/menu/own/pudding-dubai-chocolate-v3-960.webp"
+  },
+  "w": 1000
+ },
+ "/assets/menu/own/pudding-dubai-chocolate-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-dubai-chocolate-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-dubai-chocolate-v4-960.webp"
   },
   "w": 1000
  },
@@ -655,11 +679,27 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-durian-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-durian-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-durian-v4-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-durian.webp": {
   "h": 1000,
   "sizes": {
    "480": "/assets/opt/menu/own/pudding-durian-480.webp",
    "960": "/assets/opt/menu/own/pudding-durian-960.webp"
+  },
+  "w": 1000
+ },
+ "/assets/menu/own/pudding-kiwi-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-kiwi-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-kiwi-v4-960.webp"
   },
   "w": 1000
  },
@@ -687,6 +727,14 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-mango-puree-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-mango-puree-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-mango-puree-v4-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-mango-puree.webp": {
   "h": 1000,
   "sizes": {
@@ -703,11 +751,27 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-mango-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-mango-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-mango-v4-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-mango.webp": {
   "h": 1000,
   "sizes": {
    "480": "/assets/opt/menu/own/pudding-mango-480.webp",
    "960": "/assets/opt/menu/own/pudding-mango-960.webp"
+  },
+  "w": 1000
+ },
+ "/assets/menu/own/pudding-matcha-red-bean-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-matcha-red-bean-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-matcha-red-bean-v4-960.webp"
   },
   "w": 1000
  },
@@ -727,6 +791,14 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-original-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-original-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-original-v4-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-original.webp": {
   "h": 1000,
   "sizes": {
@@ -740,6 +812,14 @@
   "sizes": {
    "480": "/assets/opt/menu/own/pudding-osmanthus-v3-480.webp",
    "960": "/assets/opt/menu/own/pudding-osmanthus-v3-960.webp"
+  },
+  "w": 1000
+ },
+ "/assets/menu/own/pudding-osmanthus-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-osmanthus-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-osmanthus-v4-960.webp"
   },
   "w": 1000
  },
@@ -759,6 +839,14 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-papaya-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-papaya-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-papaya-v4-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-papaya.webp": {
   "h": 1000,
   "sizes": {
@@ -772,6 +860,14 @@
   "sizes": {
    "480": "/assets/opt/menu/own/pudding-peach-gum-v3-480.webp",
    "960": "/assets/opt/menu/own/pudding-peach-gum-v3-960.webp"
+  },
+  "w": 1000
+ },
+ "/assets/menu/own/pudding-peach-gum-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-peach-gum-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-peach-gum-v4-960.webp"
   },
   "w": 1000
  },
@@ -799,6 +895,14 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-pineapple-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-pineapple-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-pineapple-v4-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-pineapple.webp": {
   "h": 1000,
   "sizes": {
@@ -820,6 +924,14 @@
   "sizes": {
    "480": "/assets/opt/menu/own/pudding-strawberry-puree-v3-480.webp",
    "960": "/assets/opt/menu/own/pudding-strawberry-puree-v3-960.webp"
+  },
+  "w": 1000
+ },
+ "/assets/menu/own/pudding-strawberry-puree-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-strawberry-puree-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-strawberry-puree-v4-960.webp"
   },
   "w": 1000
  },
@@ -847,6 +959,14 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-strawberry-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-strawberry-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-strawberry-v4-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-strawberry.webp": {
   "h": 1000,
   "sizes": {
@@ -871,6 +991,14 @@
   },
   "w": 1000
  },
+ "/assets/menu/own/pudding-super-berry-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-super-berry-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-super-berry-v4-960.webp"
+  },
+  "w": 1000
+ },
  "/assets/menu/own/pudding-super-berry.webp": {
   "h": 1000,
   "sizes": {
@@ -884,6 +1012,14 @@
   "sizes": {
    "480": "/assets/opt/menu/own/pudding-taro-v2-480.webp",
    "960": "/assets/opt/menu/own/pudding-taro-v2-960.webp"
+  },
+  "w": 1000
+ },
+ "/assets/menu/own/pudding-taro-v4.webp": {
+  "h": 1000,
+  "sizes": {
+   "480": "/assets/opt/menu/own/pudding-taro-v4-480.webp",
+   "960": "/assets/opt/menu/own/pudding-taro-v4-960.webp"
   },
   "w": 1000
  },
