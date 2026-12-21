@@ -2167,6 +2167,30 @@
   },
   "w": 1074
  },
+ "/assets/menu/wall-street/9554264.jpg": {
+  "h": 976,
+  "sizes": {
+   "480": "/assets/opt/menu/wall-street/9554264-480.webp",
+   "960": "/assets/opt/menu/wall-street/9554264-960.webp"
+  },
+  "w": 976
+ },
+ "/assets/menu/wall-street/9554268.jpg": {
+  "h": 976,
+  "sizes": {
+   "480": "/assets/opt/menu/wall-street/9554268-480.webp",
+   "960": "/assets/opt/menu/wall-street/9554268-960.webp"
+  },
+  "w": 976
+ },
+ "/assets/menu/wall-street/9554272.jpg": {
+  "h": 1074,
+  "sizes": {
+   "480": "/assets/opt/menu/wall-street/9554272-480.webp",
+   "960": "/assets/opt/menu/wall-street/9554272-960.webp"
+  },
+  "w": 1074
+ },
  "/assets/menu/water-chestnuts-popping-boba-56768bdc.jpg": {
   "h": 1920,
   "sizes": {

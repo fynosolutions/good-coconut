@@ -6,7 +6,7 @@
     "address": "47 Broadway, New York, NY 10006"
   },
   "source_url": "https://pos.chowbus.com/online-ordering/store/Good-Coconutwall-street/44491",
-  "captured_date": "2026-12-18",
+  "captured_date": "2026-12-21",
   "capture_timezone": "Asia/Shanghai",
   "currency": "USD",
   "content_policy": "Use the visible source menu and store-specific descriptions, prices and options. Do not publish stock status.",
@@ -8134,27 +8134,6 @@
           }
         },
         {
-          "id": "9400442",
-          "description_en": "",
-          "description_zh": "",
-          "image": {
-            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl3T0RZM09RRUVRbXh2WWdBPS0tWHl2dGNuaE5VZlZqSHNGWVBnWWEyZVZ5UVZlMVFuTTlKNW9wL3RpelQ4Yz0",
-            "local_path": "images/wall-street/9400442.jpg",
-            "width": 1254,
-            "height": 1254
-          },
-          "option_groups": [],
-          "sizes": [],
-          "order": 18,
-          "name_en": "whole coconut triple pudding",
-          "name_zh": "整颗3吃椰奶布丁",
-          "price": {
-            "amount": "14.99",
-            "currency": "USD",
-            "display": "$14.99⁺"
-          }
-        },
-        {
           "id": "9494414",
           "description_en": "",
           "description_zh": "",
@@ -8167,7 +8146,7 @@
           },
           "option_groups": [],
           "sizes": [],
-          "order": 19,
+          "order": 18,
           "name_en": "matcha red bean coconut pudding",
           "name_zh": "抹茶红豆椰奶布丁",
           "price": {
