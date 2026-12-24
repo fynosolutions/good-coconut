@@ -6,7 +6,7 @@
     "address": "47 Broadway, New York, NY 10006"
   },
   "source_url": "https://pos.chowbus.com/online-ordering/store/Good-Coconutwall-street/44491",
-  "captured_date": "2026-12-22",
+  "captured_date": "2026-12-24",
   "capture_timezone": "Asia/Shanghai",
   "currency": "USD",
   "content_policy": "Use the visible source menu and store-specific descriptions, prices and options. Do not publish stock status.",
@@ -7460,8 +7460,30 @@
           ]
         },
         {
-          "id": "7801281",
+          "id": "7801233",
+          "description_en": "",
+          "description_zh": "",
+          "image": {
+            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVFUzTURVMU1BRUVRbXh2WWdBPS0tVUhUYTUrbkFuL2RtUWdxY05WaE51aElIaWlGWTArVVRyUGhhQytDRzlzWT0",
+            "local_path": "images/own/pudding-dragon-fruit-v4.webp",
+            "width": 1000,
+            "height": 1000,
+            "own": true
+          },
+          "option_groups": [],
+          "sizes": [],
           "order": 12,
+          "name_en": "dragon fruit pudding",
+          "name_zh": "火龙果椰奶布丁",
+          "price": {
+            "amount": "14.99",
+            "currency": "USD",
+            "display": "$14.99⁺"
+          }
+        },
+        {
+          "id": "7801281",
+          "order": 13,
           "name_en": "mango puree pudding",
           "name_zh": "芒果啵啵",
           "description_en": "",
@@ -7619,7 +7641,7 @@
         },
         {
           "id": "7801231",
-          "order": 13,
+          "order": 14,
           "name_en": "strawberry puree pudding",
           "name_zh": "草莓啵啵",
           "description_en": "",
@@ -7777,7 +7799,7 @@
         },
         {
           "id": "7801257",
-          "order": 14,
+          "order": 15,
           "name_en": "mango pudding",
           "name_zh": "芒果椰奶布丁",
           "description_en": "",
@@ -7935,7 +7957,7 @@
         },
         {
           "id": "8917247",
-          "order": 15,
+          "order": 16,
           "name_en": "avocado coconut pudding",
           "name_zh": "牛油果椰奶布丁",
           "description_en": "",
@@ -8103,7 +8125,7 @@
           },
           "option_groups": [],
           "sizes": [],
-          "order": 16,
+          "order": 17,
           "name_en": "kiwi pudding",
           "name_zh": "奇异果布丁",
           "price": {
@@ -8124,7 +8146,7 @@
           },
           "option_groups": [],
           "sizes": [],
-          "order": 17,
+          "order": 18,
           "name_en": "coconut double pudding",
           "name_zh": "椰子布丁2吃",
           "price": {
@@ -8146,7 +8168,7 @@
           },
           "option_groups": [],
           "sizes": [],
-          "order": 18,
+          "order": 19,
           "name_en": "whole coconut triple pudding",
           "name_zh": "整颗3吃椰奶布丁",
           "price": {
@@ -8168,7 +8190,7 @@
           },
           "option_groups": [],
           "sizes": [],
-          "order": 19,
+          "order": 20,
           "name_en": "matcha red bean coconut pudding",
           "name_zh": "抹茶红豆椰奶布丁",
           "price": {
