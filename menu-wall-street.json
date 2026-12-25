@@ -6,7 +6,7 @@
     "address": "47 Broadway, New York, NY 10006"
   },
   "source_url": "https://pos.chowbus.com/online-ordering/store/Good-Coconutwall-street/44491",
-  "captured_date": "2026-12-24",
+  "captured_date": "2026-12-25",
   "capture_timezone": "Asia/Shanghai",
   "currency": "USD",
   "content_policy": "Use the visible source menu and store-specific descriptions, prices and options. Do not publish stock status.",
@@ -4052,28 +4052,6 @@
             "amount": "5.35",
             "currency": "USD",
             "display": "$5.35⁺"
-          }
-        },
-        {
-          "id": "9216717",
-          "description_en": "",
-          "description_zh": "",
-          "image": {
-            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakV5TmprNU1nRUVRbXh2WWdBPS0tbTdxR2h2NmVwYkVReG5LWVVOYUUzRUxyUEVMTS8vWDlzOFNOWjVjd0xhUT0",
-            "local_path": "images/own/menu-bubble-milk-tea.webp",
-            "width": 1200,
-            "height": 900,
-            "own": true
-          },
-          "option_groups": [],
-          "sizes": [],
-          "order": 12,
-          "name_en": "bubble milk tea",
-          "name_zh": "珍珠奶茶",
-          "price": {
-            "amount": "6.99",
-            "currency": "USD",
-            "display": "$6.99⁺"
           }
         }
       ]
@@ -10266,28 +10244,6 @@
           },
           "option_groups": [],
           "sizes": []
-        },
-        {
-          "id": "9224411",
-          "description_en": "",
-          "description_zh": "",
-          "image": {
-            "source_url": "",
-            "local_path": "images/own/topping-brown-sugar-tapioca-boba.webp",
-            "width": 1483,
-            "height": 1920,
-            "own": true
-          },
-          "option_groups": [],
-          "sizes": [],
-          "order": 13,
-          "name_en": "brown sugar tapioca boba",
-          "name_zh": "黑糖珍珠",
-          "price": {
-            "amount": "1.00",
-            "currency": "USD",
-            "display": "$1.00"
-          }
         }
       ]
     },
