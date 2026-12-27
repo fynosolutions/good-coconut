@@ -6,7 +6,7 @@
     "address": "47 Broadway, New York, NY 10006"
   },
   "source_url": "https://pos.chowbus.com/online-ordering/store/Good-Coconutwall-street/44491",
-  "captured_date": "2026-12-25",
+  "captured_date": "2026-12-27",
   "capture_timezone": "Asia/Shanghai",
   "currency": "USD",
   "content_policy": "Use the visible source menu and store-specific descriptions, prices and options. Do not publish stock status.",
@@ -17,69 +17,6 @@
       "name_en": "Seasonal Limited",
       "name_zh": "季节限定",
       "items": [
-        {
-          "id": "9554264",
-          "description_en": "",
-          "description_zh": "",
-          "image": {
-            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl3T0RjMk1RRUVRbXh2WWdBPS0tWEpycTNiVlBrU1pma1FZUml6THRkYzJWUDNOempkQTY5M3RIY01OYnNMRT0",
-            "local_path": "images/wall-street/9554264.jpg",
-            "width": 976,
-            "height": 976
-          },
-          "option_groups": [],
-          "sizes": [],
-          "order": 1,
-          "name_en": "golden corn",
-          "name_zh": "金牌奶香玉米",
-          "price": {
-            "amount": "6.99",
-            "currency": "USD",
-            "display": "$6.99⁺"
-          }
-        },
-        {
-          "id": "9554268",
-          "description_en": "",
-          "description_zh": "",
-          "image": {
-            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl3T0RjMk13RUVRbXh2WWdBPS0tZ2VEYlhnWEw4TndqcEdORFNDSldKOTkxYUphY0tpODJQR1FrM2NHL1VHcz0",
-            "local_path": "images/wall-street/9554268.jpg",
-            "width": 976,
-            "height": 976
-          },
-          "option_groups": [],
-          "sizes": [],
-          "order": 2,
-          "name_en": "jasmine corn",
-          "name_zh": "茉香玉米露",
-          "price": {
-            "amount": "6.89",
-            "currency": "USD",
-            "display": "$6.89⁺"
-          }
-        },
-        {
-          "id": "9554272",
-          "description_en": "",
-          "description_zh": "",
-          "image": {
-            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl3T0RjMk5RRUVRbXh2WWdBPS0tVVdZM3U1VHpydng4Y3dHYU1oanFlZ2dvNzJoMk9oek5Vc1c2aFIydW96az0",
-            "local_path": "images/wall-street/9554272.jpg",
-            "width": 1074,
-            "height": 1074
-          },
-          "option_groups": [],
-          "sizes": [],
-          "order": 3,
-          "name_en": "corn matcha",
-          "name_zh": "玉米抹茶",
-          "price": {
-            "amount": "7.45",
-            "currency": "USD",
-            "display": "$7.45⁺"
-          }
-        },
         {
           "id": "332231-3",
           "description_en": "",
@@ -92,7 +29,7 @@
           },
           "option_groups": [],
           "sizes": [],
-          "order": 4,
+          "order": 1,
           "name_en": "persimmon licious",
           "name_zh": "心想柿成",
           "price": {
@@ -113,7 +50,7 @@
           },
           "option_groups": [],
           "sizes": [],
-          "order": 5,
+          "order": 2,
           "name_en": "lucky persimmon",
           "name_zh": "喜柿生椰",
           "price": {
@@ -134,7 +71,7 @@
           },
           "option_groups": [],
           "sizes": [],
-          "order": 6,
+          "order": 3,
           "name_en": "persimmon coconut milk (iced)",
           "name_zh": "柿柿椰椰 (冷)",
           "price": {
@@ -155,7 +92,7 @@
           },
           "option_groups": [],
           "sizes": [],
-          "order": 7,
+          "order": 4,
           "name_en": "persimmon coconut milk (hot)",
           "name_zh": "柿柿如意 (热)",
           "price": {
@@ -176,7 +113,7 @@
           },
           "option_groups": [],
           "sizes": [],
-          "order": 8,
+          "order": 5,
           "name_en": "persimmon puree pudding",
           "name_zh": "喜柿啵啵",
           "price": {
@@ -197,7 +134,7 @@
           },
           "option_groups": [],
           "sizes": [],
-          "order": 9,
+          "order": 6,
           "name_en": "persimmon pudding",
           "name_zh": "喜柿多多布丁",
           "price": {
