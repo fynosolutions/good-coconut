@@ -188,6 +188,8 @@
  .is-plain .menu-hero-copy>a{grid-area:3/2;justify-self:start;align-self:end}
 }
 
+@media(max-width:800px){.page-menu .menu-hero-layout.is-plain{margin-bottom:28px}}
+
 /* Phone pass (2026-11-21): the menu kicker was 10px; shop links under the Visit us title were 22px tall to tap */
 .menu-hero-copy .place-note{font-size:12px}
 .hero5-shops a{display:inline-block;padding-block:8px}
