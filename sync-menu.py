@@ -1,11 +1,12 @@
 """Bring menu-content.json (Flushing) and menu-wall-street.json (FiDi) up to date with each shop's Chowbus page.
 What the Chowbus page shows wins: categories, item order, names, prices, photos. Items no longer listed are dropped.
-For an item we already had, its saved details (options, sizes, descriptions) are kept. The seasonal persimmon
+Options (toppings, ice, sugar and what they add to the price) follow Chowbus too (2026-12-29).
+For an item we already had, its other saved details (sizes, descriptions) are kept. The seasonal persimmon
 category is always placed first (owner request 2026-11-21).
 usage: python3 sync-menu.py            (then: python3 opt-images.py && node build.mjs)
        python3 sync-menu.py --dry      (print the differences, write nothing)
 """
-import json, re, html, os, sys, datetime, urllib.request
+import json, re, html, os, sys, time, datetime, urllib.request
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -58,6 +59,44 @@ def live_menu(url):
     return cats, meals
 
 
+def live_options(ids):
+    """id -> option groups as customers see them when they open an item. Public endpoint, no login."""
+    url = 'https://api.chowbus.com/compendium/api/v1/online_ordering/meal_instances?meal_instance_ids=' + ','.join(ids) + '&includes=customized_property_tree'
+    for attempt in range(3):
+        try:
+            data = json.loads(fetch(url))['data']
+            break
+        except Exception as e:
+            if attempt == 2:
+                raise SystemExit(f'Options not read from Chowbus ({e}); nothing changed.')
+            time.sleep(5)
+    out = {}
+    for m in data:
+        groups = []
+        for g in m.get('customized_properties') or []:
+            # quota 0 = sold out for now: customers still see it, and the site does not publish stock. Otherwise invisible = hidden.
+            opts = [o for o in g.get('customized_options') or [] if o.get('is_visible') is not False or o.get('quota') == 0]
+            if opts:
+                groups.append({'id': g['id'], 'name_en': g['name'], 'name_zh': g.get('foreign_name') or '', 'min_selected_options': g.get('min_selected_option'), 'max_selected_options': g.get('max_selected_option'),
+                               'options': [{'id': o['id'], 'name_en': o['name'], 'name_zh': o.get('foreign_name') or '', 'price_adjustment': {'amount': str(o['price']), 'currency': 'USD'}} for o in opts]})
+        out[m['id']] = {'name': m['name'].strip().lower(), 'groups': groups}
+    if not any(m['groups'] for m in out.values()):
+        raise SystemExit('No options read from Chowbus: the format changed. Nothing changed.')
+    return out
+
+
+def flat(groups):
+    return {(g['name_en'].strip().lower(), o['name_en'].strip().lower()): (float(o['price_adjustment']['amount']), g['name_zh'], o['name_zh']) for g in groups for o in g['options']}
+
+
+def option_diff(old, new):
+    a, b = flat(old), flat(new)
+    parts = [f'-{k[1]}' for k in a if k not in b] + [f'+{k[1]} ${b[k][0]:.2f}' for k in b if k not in a]
+    parts += [f'{k[1]} ${a[k][0]:.2f}->${b[k][0]:.2f}' for k in b if k in a and a[k][0] != b[k][0]]
+    parts += [f'{k[1]} zh' for k in b if k in a and a[k][0] == b[k][0] and a[k][1:] != b[k][1:]]
+    return ', '.join(parts)
+
+
 # our own photos by item name, from both shops: a new item that the other shop already sells reuses its photo (2026-12-15)
 OWN = {}
 for file, _ in STORES:
@@ -70,6 +109,7 @@ for file, key in STORES:
     path = os.path.join(ROOT, file)
     old = json.load(open(path, encoding='utf8'))
     cats, meals = live_menu(old['source_url'])
+    choices = live_options(list(dict.fromkeys([m['id'] for m in meals.values()] + [str(it['id']) for c in old['categories'] for it in c['items'] if str(it['id']).isdigit()])))
     old_cat = {c['name_en']: c for c in old['categories']}
     old_item_in = {(c['name_en'], it['name_en'].strip().lower()): it for c in old['categories'] for it in c['items']}
     old_item = {}
@@ -105,6 +145,14 @@ for file, key in STORES:
             it.update(order=n, name_en=li['name_en'], name_zh=li['name_zh'])
             if not it.get('points'):     # points items show "100 pts" on Chowbus; keep their saved listing
                 it['price'] = {'amount': li['amount'], 'currency': 'USD', 'display': li['price_display']}
+            got = choices.get(rec.get('id')) or choices.get(str(it['id']))
+            if got and got['name'] == k:
+                d = option_diff(it['option_groups'], got['groups'])
+                if d:
+                    log.append(f'  options {c["name_en"]} / {k}: {d}')
+                    it['option_groups'] = got['groups']
+            else:
+                log.append(f'  no options record for {k}, kept as is')
             if it['image'].get('own'):   # our own product photo (2026-11-21, owner approved); Chowbus photo changes don't replace it
                 pass
             elif li['image_url'] and li['image_url'] != it['image'].get('source_url'):
@@ -125,6 +173,11 @@ for file, key in STORES:
         for it in (prev_cat or {}).get('items', []):
             if it.get('manual') and it['name_en'].strip().lower() not in seen:
                 it['order'] = len(items) + 1
+                got = choices.get(str(it['id']))
+                d = option_diff(it['option_groups'], got['groups']) if got else ''
+                if d:
+                    log.append(f'  options {c["name_en"]} / {it["name_en"]}: {d}')
+                    it['option_groups'] = got['groups']
                 items.append(it)
                 log.append(f'  kept manual {it["name_en"]}')
         out.append({'id': cid, 'order': order + 1, 'name_en': c['name_en'], 'name_zh': c['name_zh'], 'items': items})

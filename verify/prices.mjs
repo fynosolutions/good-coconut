@@ -29,7 +29,8 @@ try{ const ctx=await context(b); await Promise.all(Object.entries(SHOPS).map(asy
    if(q&&q.zh!==s.zh) fail.push(`菜名 | ${tag}「${s.name}」中文名 官网「${s.zh}」→ 收银「${q.zh}」`); }
   for(const q of pos) if(!S.has(key(q))) fail.push(`价格 | ${tag}「${q.cat} / ${q.name}」${q.price} 收银在卖,官网没有`);
   for(const [i,[n,v]] of ld.entries()){ const s=site[i],own=(s?.price.includes('pts')?s.listed:s?.price||'').replace(/[^0-9.]/g,''); if(!s||low(n)!==low(s.name)||Number(v)!==Number(own)) fail.push(`价格 | ${tag}「${n}」给 Google 看的价 ${v} 和页面上的 ${own} 不一样`); } if(ld.length!==site.length) fail.push(`价格 | ${tag} 给 Google 看的菜单 ${ld.length} 道,页面 ${site.length} 道`);
-  for(const [n,v] of Object.entries(POSTER.prices)){ const q=byName.get(n); if(!q) fail.push(`价格 | ${tag} 柿子海报上的「${n}」收银已经不卖`); else if(Number(q.price.replace(/[^0-9.]/g,''))!==v) fail.push(`价格 | ${tag} 柿子海报「${n}」${usd(v)} → 收银 ${q.price}`); }
+  const poster=await p.locator('img[src*="persimmon-poster"]').count()>0; if(poster!==(id==='manhattan')) fail.push(`价格 | ${tag} 菜单页${poster?'挂着柿子海报,上面印的是 FiDi 的价':'的柿子海报不见了'}`);
+  if(poster) for(const [n,v] of Object.entries(POSTER.prices)){ const q=byName.get(n); if(!q) fail.push(`价格 | ${tag} 柿子海报上的「${n}」收银已经不卖`); else if(Number(q.price.replace(/[^0-9.]/g,''))!==v) fail.push(`价格 | ${tag} 柿子海报「${n}」${usd(v)} → 收银 ${q.price}`); }
   // ── 加料和规格:逐道菜比,再按「同一个加料、同一种错」合并成一条 ──
   const agg=new Map(),add=(k,s)=>{ (agg.get(k)||agg.set(k,[]).get(k)).push(s.name); detail.push(`${tag}\t${s.name}\t${k}`); }; let nOpt=0;
   for(const s of site){ const cand=api.filter(m=>low(m.name)===low(s.name)),a=cand.find(m=>m.id===s.id)||cand.find(m=>usd(m.price)===s.price.replace('⁺',''))||cand[0]; if(!a) continue;

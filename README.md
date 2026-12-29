@@ -92,7 +92,7 @@ npm start
 - 视觉参考：https://coconutglens.jp/ 及用户提供的技术分析文档；没有复制其品牌素材或经营信息。
 - 邮件 API：https://resend.com/docs/api-reference/emails/send-email 。
 
-按用户决定，展示电话和营业时间以品牌官网为依据。Flushing 显示 11:00–21:30，而 Chowbus 的接单截止时间不同；两者不合并。Manhattan 官网电话为 (929) 488-8858，Chowbus 号码不同，本版本采用官网号码。原站联系页明确指向 Flushing，未将共享页脚时间推定为 Manhattan 独立营业时间，故 Manhattan 提供电话咨询。
+按用户决定，营业时间和邮编以 Google 商家页为准（2026-12-29）：Flushing 周一至周五 11:00–21:00、周六日 11:00–21:30、邮编 11354；FiDi 每天 11:00–21:00。Chowbus 的接单截止时间不同，两者不合并。Manhattan 官网电话为 (929) 488-8858，Chowbus 号码不同，本版本采用官网号码。原站联系页明确指向 Flushing，未将共享页脚时间推定为 Manhattan 独立营业时间，故 Manhattan 提供电话咨询。
 
 原站社交账号以文字列出，未核实到可迁移的真实外链，保留原账号文字；不猜测微信／小红书的链接。正式发布地址尚未确定，因此没有把原站域名错误写成新版 canonical，也未生成指向未知地址的 sitemap。
 

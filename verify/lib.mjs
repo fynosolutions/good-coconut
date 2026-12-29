@@ -2,7 +2,7 @@
 import {chromium,webkit,devices} from 'playwright'; import {createApp} from '../server.mjs';
 export {chromium,webkit,devices};
 // 第二份事实:故意不从 content.mjs 读,那边改错这里会红。店里真改了,两边一起改。
-// 地址电话营业时间来源:两家店的 Google 商家页(电话地址 2026-12-29 现读;一周营业时间 2026-12-08 读,检查时再现读「今天」那一行核对)。
+// 地址电话营业时间来源:两家店的 Google 商家页(2026-12-29 现读,营业时间一周七天都读了,检查时再现读「今天」那一行核对)。
 const day=(wk,we)=>({Monday:wk,Tuesday:wk,Wednesday:wk,Thursday:wk,Friday:wk,Saturday:we,Sunday:we});
 export const SHOPS={
  flushing:{name:'Flushing',menu:'/menu/',street:'41-28 Main St',unit:'T6',city:'Flushing',zip:'11354',phone:'(917) 285-2287',tel:'tel:+19172852287',hours:day('11 AM–9 PM','11 AM–9:30 PM'),place:'ChIJ4SGrzKVhwokRDcxRcQg3UAQ',
