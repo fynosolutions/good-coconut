@@ -12,7 +12,7 @@ const RULES=[
  [/^\(917\) 285-2287$/,is(F.tel)],[/^\(646\) 490-7777$/,is(M.tel)],[/^goodcoconut01@gmail\.com$/,h=>h.split('?')[0]===MAIL],
  [/^(Instagram )?@goodcoconutny$/,is(IG)],[/^video by @/,h=>/^https:\/\/www\.instagram\.com\/p\/[\w-]+\/$/.test(h)],
  [/^Home$/,is('/')],[/^Gallery$/,is('/#gallery')],[/^Contact$|^Questions & catering$|^Planning something\? Get in touch$/,is('/contact-us/')],[/^(Visit us|Order online|Find our shops|Addresses, hours and maps)$/,is('/online/')],
- [/^(Menu|Full menu|See the full menu.*|FiDi menu)$/,h=>h.startsWith('/menu/')],[/^View the menu$|^See the persimmon menu$/,h=>/^\/menu\/(wall-street\/)?(#menu-browse)?$/.test(h)],
+ [/^(Menu|Full menu|See the full menu.*|FiDi menu)$/,h=>h.startsWith('/menu/')],[/^Order online & earn points$/,is(F.order,M.order)],/* 会员弹窗,几秒后才出;哪家店对哪家由 walk.mjs 查 */[/^View the menu$|^See the persimmon menu$/,h=>/^\/menu\/(wall-street\/)?(#menu-browse)?$/.test(h)],
  [/^41-28 Main St|^Flushing · |^Golden Shopping Mall$/,is('/online/#flushing','#flushing')],[/^47 Broadway|^FiDi · |^Golden Mall FiDi$/,is('/online/#manhattan','#manhattan')],
  [/^Flushing 法拉盛$/,is('/menu/#menu-browse')],[/^FiDi 华尔街$/,is('/menu/wall-street/#menu-browse')],[/^Flushing$/,is('/online/#flushing')],[/^FiDi$/,is('/online/#manhattan')],
  [/^Find your favorite$/,is('#menu-browse')],[/See the drinks$/,h=>/^\/menu\/.*#category-\d+$/.test(h)],[/See the puddings$/,h=>/^\/menu\/.*#category-\d+$/.test(h)],[/See the waffles$/,h=>/^\/menu\/.*#category-\d+$/.test(h)],
