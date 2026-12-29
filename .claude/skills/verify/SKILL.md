@@ -27,7 +27,7 @@ npm run -s verify; echo "退出码 $?"
 
 单跑一项（都可以加 `BASE=https://goodcoconutusa.com` 测线上）：
 - `node verify/prices.mjs`：FiDi、法拉盛两份菜单分别对各自的 Chowbus，每次现读。单品价、中文名、漏上和下架的菜、加料规格和加价、柿子海报图里的价、给 Google 看的价、首页点名的产品还卖不卖
-- `node verify/links.mjs`：每个按钮的文字和去向、站内链接和 # 位置、图和视频文件、站外链接打开认店名街名；挡机器人的（Uber Eats）交给主仓 `tools/site_truth.py` 去看，连营业时间里停没停单一起报
+- `node verify/links.mjs`：每个按钮的文字和去向、站内链接和 # 位置、图和视频文件、站外链接打开认店名街名；Uber Eats 和 Chowbus 交给主仓 `tools/site_truth.py` 去看，连营业时间里停没停单一起报。Chowbus 报 Paused = 店里手动关了接单，不是网站坏了：写进汇报交给毛问店里，别改网站、别登记
 - `node verify/walk.mjs`：6 页 × 4 种屏幕的破图、溢出、脚本报错；手机电脑各走一趟并录屏；地址电话对 Google 地图现读，营业时间一周七天逐天比；联系表单的收信服务真的应答；Google 统计和 Clarity 没被安全设置挡住
 
 菜单价由每天 10:40 的自动同步管（主仓 `domains/site-menu-sync`），2026-12-29 起加料和规格也一起更新；它不看海报图里的价。柿子海报印的是 FiDi 的价，只挂 FiDi 页，挂到法拉盛页会红。
@@ -55,7 +55,7 @@ npm run -s verify; echo "退出码 $?"
 ## 查不到的（汇报时照实说）
 
 - 这是模拟的手机，不是真 iPhone
-- 打烊时跑，Uber Eats 只能认出是本店；停没停单要在 11:00–20:00 再跑一次 `node verify/links.mjs`
+- 打烊时跑，Uber Eats 和 Chowbus 只能认出是本店；停没停单要在 11:00–20:00 再跑一次 `node verify/links.mjs`
 - Instagram 只认主页名字；饭团和熊猫在官网上只有图标没有链接
 - 柿子海报的价印在图里，`prices.mjs` 里是人眼抄的；换图会红，要重抄。其他图里的字没查
 - 菜品说明、加料的中文名没逐字比；收银「售罄」的加料不算错（官网规矩是不写库存）
