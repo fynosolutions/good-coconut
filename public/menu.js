@@ -2,7 +2,7 @@ const menuTimeout=ms=>{if(AbortSignal.timeout)return AbortSignal.timeout(ms);con
 if(document.querySelector('#menu-search')){
  const locationNav=document.querySelector('.menu-location-switch');
  const dialog=document.querySelector('.menu-dialog');
- const parts=['.menu-store-note','.menu-layout','.menu-outro'];
+ const parts=['.menu-hero-layout','.menu-store-note','.menu-layout','.menu-outro'];
  const route=pathname=>pathname.replace(/\/?$/,'/');
  let activeRoute=route(location.pathname),requestId=0;
  let search,categories,links,status,clear,empty,trigger,scheduled=false;
@@ -73,13 +73,16 @@ if(document.querySelector('#menu-search')){
   try{
    const next=await loadMenu(path);
    if(id!==requestId)return;
-   const y=restoreY??scrollY;
    if(push){
     history.replaceState({...history.state,menuScroll:scrollY},'');
-    history.pushState({menuScroll:y},'',url.pathname+url.search+url.hash);
+    history.pushState({menuScroll:scrollY},'',url.pathname+url.search+url.hash);
    }
    if(dialog.open){trigger=null;dialog.close();}
+   const navTop=locationNav.getBoundingClientRect().top;
    parts.forEach((selector,index)=>document.querySelector(selector).replaceWith(next.nodes[index].cloneNode(true)));
+   // The two heroes differ in height (only FiDi has the poster): keep the shop switch where the visitor tapped it.
+   const y=restoreY??Math.max(0,scrollY+locationNav.getBoundingClientRect().top-navTop);
+   if(push)history.replaceState({...history.state,menuScroll:y},'');
    document.title=next.title;
    document.querySelector('meta[name="description"]').content=next.description;
    activeRoute=path;

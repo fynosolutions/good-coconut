@@ -179,7 +179,16 @@
  .page-menu .menu-hero-layout{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,3vw,44px);align-items:center}
  .page-menu .menu-hero h1{font-size:clamp(44px,4.5vw,66px);line-height:1.02}
  .page-menu .menu-hero-art{max-width:none;width:100%;justify-self:stretch}
+ /* No poster (Flushing, 2026-12-29): headline left, line and link right, on the same columns as "Browse the menu" below */
+ .page-menu .menu-hero-layout.is-plain{grid-template-columns:minmax(0,1fr)}
+ .is-plain .menu-hero-copy{display:grid;grid-template-columns:1.2fr 1fr;column-gap:10%}
+ .is-plain .menu-hero-copy .place-note{grid-column:1/-1}
+ .is-plain .menu-hero-copy h1{grid-row:2/4}
+ .is-plain .menu-hero-copy>p{grid-area:2/2;align-self:end;margin:0 0 14px}
+ .is-plain .menu-hero-copy>a{grid-area:3/2;justify-self:start;align-self:end}
 }
+
+@media(max-width:800px){.page-menu .menu-hero-layout.is-plain{margin-bottom:28px}}
 
 /* Phone pass (2026-11-21): the menu kicker was 10px; shop links under the Visit us title were 22px tall to tap */
 .menu-hero-copy .place-note{font-size:12px}

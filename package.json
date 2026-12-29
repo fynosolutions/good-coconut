@@ -9,12 +9,14 @@
     "test": "node --test test-server.mjs test-vercel.mjs",
     "check": "node --check server.mjs && node --check public/app.js && node --check api/contact.js && node --check menu.mjs && node --check public/menu.js && node --check gallery.mjs && node --check public/gallery.js",
     "qa:gallery": "node qa-gallery.mjs",
-    "qa:critique": "node qa-critique-update.mjs"
+    "qa:critique": "node qa-critique-update.mjs",
+    "verify": "node verify/run.mjs"
   },
   "engines": {
     "node": "22.x"
   },
   "devDependencies": {
+    "playwright": "^1.63.0",
     "puppeteer-core": "^25.16.0"
   }
 }
