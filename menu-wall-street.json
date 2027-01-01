@@ -6,7 +6,7 @@
     "address": "47 Broadway, New York, NY 10006"
   },
   "source_url": "https://pos.chowbus.com/online-ordering/store/Good-Coconutwall-street/44491",
-  "captured_date": "2026-12-31",
+  "captured_date": "2027-01-01",
   "capture_timezone": "Asia/Shanghai",
   "currency": "USD",
   "content_policy": "Use the visible source menu and store-specific descriptions, prices and options. Do not publish stock status.",
@@ -10148,8 +10148,184 @@
           ]
         },
         {
-          "id": "7801244",
+          "id": "7801280",
+          "description_en": "",
+          "description_zh": "",
+          "image": {
+            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVFUzTURVM013RUVRbXh2WWdBPS0tNHJzdDFmQTV3V3RLcnRlVldaT0lJMEk2bFpldjAzWDcrZjN6QXhKSTBNYz0",
+            "local_path": "images/own/pudding-papaya-v4.webp",
+            "width": 1000,
+            "height": 1000,
+            "own": true
+          },
+          "option_groups": [
+            {
+              "id": "256780",
+              "name_en": "size",
+              "name_zh": "尺寸",
+              "min_selected_options": 1,
+              "max_selected_options": 1,
+              "options": [
+                {
+                  "id": "1581131",
+                  "name_en": "cup",
+                  "name_zh": "杯",
+                  "price_adjustment": {
+                    "amount": "0",
+                    "currency": "USD"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "256795",
+              "name_en": "toppings",
+              "name_zh": "小料",
+              "min_selected_options": null,
+              "max_selected_options": null,
+              "options": [
+                {
+                  "id": "1581192",
+                  "name_en": "water chestnuts popping boba",
+                  "name_zh": "马蹄爆爆珠",
+                  "price_adjustment": {
+                    "amount": "0.79",
+                    "currency": "USD"
+                  }
+                },
+                {
+                  "id": "1581193",
+                  "name_en": "original boba",
+                  "name_zh": "原味脆啵啵",
+                  "price_adjustment": {
+                    "amount": "0.79",
+                    "currency": "USD"
+                  }
+                },
+                {
+                  "id": "1581195",
+                  "name_en": "brown sugar crystal boba (agar jelly)",
+                  "name_zh": "黑糖脆啵啵",
+                  "price_adjustment": {
+                    "amount": "0.79",
+                    "currency": "USD"
+                  }
+                },
+                {
+                  "id": "1581196",
+                  "name_en": "red bean",
+                  "name_zh": "红豆",
+                  "price_adjustment": {
+                    "amount": "0.79",
+                    "currency": "USD"
+                  }
+                },
+                {
+                  "id": "1581197",
+                  "name_en": "mango",
+                  "name_zh": "芒果",
+                  "price_adjustment": {
+                    "amount": "0.79",
+                    "currency": "USD"
+                  }
+                },
+                {
+                  "id": "1581198",
+                  "name_en": "diced coconut",
+                  "name_zh": "椰肉",
+                  "price_adjustment": {
+                    "amount": "0.79",
+                    "currency": "USD"
+                  }
+                },
+                {
+                  "id": "1581199",
+                  "name_en": "taro paste",
+                  "name_zh": "芋泥",
+                  "price_adjustment": {
+                    "amount": "0.79",
+                    "currency": "USD"
+                  }
+                },
+                {
+                  "id": "1581200",
+                  "name_en": "expresso",
+                  "name_zh": "意式浓缩",
+                  "price_adjustment": {
+                    "amount": "1.5",
+                    "currency": "USD"
+                  }
+                },
+                {
+                  "id": "1581202",
+                  "name_en": "condensed milk",
+                  "name_zh": "炼乳",
+                  "price_adjustment": {
+                    "amount": "0.49",
+                    "currency": "USD"
+                  }
+                },
+                {
+                  "id": "1581203",
+                  "name_en": "mango boba",
+                  "name_zh": "芒果爆珠",
+                  "price_adjustment": {
+                    "amount": "0.79",
+                    "currency": "USD"
+                  }
+                },
+                {
+                  "id": "1581204",
+                  "name_en": "osmanthus jelly",
+                  "name_zh": "桂花冻",
+                  "price_adjustment": {
+                    "amount": "0.79",
+                    "currency": "USD"
+                  }
+                },
+                {
+                  "id": "1581206",
+                  "name_en": "coconut pudding",
+                  "name_zh": "椰奶布丁",
+                  "price_adjustment": {
+                    "amount": "0.79",
+                    "currency": "USD"
+                  }
+                },
+                {
+                  "id": "1670452",
+                  "name_en": "lychee coconut jelly",
+                  "name_zh": "荔枝椰果",
+                  "price_adjustment": {
+                    "amount": "0.79",
+                    "currency": "USD"
+                  }
+                },
+                {
+                  "id": "1862814",
+                  "name_en": "chocolate pudding",
+                  "name_zh": "巧克力布丁",
+                  "price_adjustment": {
+                    "amount": "0.89",
+                    "currency": "USD"
+                  }
+                }
+              ]
+            }
+          ],
+          "sizes": [],
           "order": 10,
+          "name_en": "papaya pudding",
+          "name_zh": "木瓜椰奶布丁",
+          "price": {
+            "amount": "11.99",
+            "currency": "USD",
+            "display": "$11.99⁺"
+          }
+        },
+        {
+          "id": "7801244",
+          "order": 11,
           "name_en": "super berry pudding",
           "name_zh": "双莓椰奶布丁",
           "description_en": "",
@@ -10492,7 +10668,7 @@
             }
           ],
           "sizes": [],
-          "order": 11,
+          "order": 12,
           "name_en": "dragon fruit pudding",
           "name_zh": "火龙果椰奶布丁",
           "price": {
@@ -10503,7 +10679,7 @@
         },
         {
           "id": "7801281",
-          "order": 12,
+          "order": 13,
           "name_en": "mango puree pudding",
           "name_zh": "芒果啵啵",
           "description_en": "",
@@ -10661,7 +10837,7 @@
         },
         {
           "id": "7801231",
-          "order": 13,
+          "order": 14,
           "name_en": "strawberry puree pudding",
           "name_zh": "草莓啵啵",
           "description_en": "",
@@ -10819,7 +10995,7 @@
         },
         {
           "id": "7801257",
-          "order": 14,
+          "order": 15,
           "name_en": "mango pudding",
           "name_zh": "芒果椰奶布丁",
           "description_en": "",
@@ -10977,7 +11153,7 @@
         },
         {
           "id": "8917247",
-          "order": 15,
+          "order": 16,
           "name_en": "avocado coconut pudding",
           "name_zh": "牛油果椰奶布丁",
           "description_en": "",
@@ -11281,7 +11457,7 @@
             }
           ],
           "sizes": [],
-          "order": 16,
+          "order": 17,
           "name_en": "kiwi pudding",
           "name_zh": "奇异果布丁",
           "price": {
@@ -11438,7 +11614,7 @@
             }
           ],
           "sizes": [],
-          "order": 17,
+          "order": 18,
           "name_en": "coconut double pudding",
           "name_zh": "椰子布丁2吃",
           "price": {
@@ -11596,7 +11772,7 @@
             }
           ],
           "sizes": [],
-          "order": 18,
+          "order": 19,
           "name_en": "whole coconut triple pudding",
           "name_zh": "整颗3吃椰奶布丁",
           "price": {
@@ -11754,7 +11930,7 @@
             }
           ],
           "sizes": [],
-          "order": 19,
+          "order": 20,
           "name_en": "matcha red bean coconut pudding",
           "name_zh": "抹茶红豆椰奶布丁",
           "price": {
@@ -14110,6 +14286,27 @@
           },
           "option_groups": [],
           "sizes": []
+        },
+        {
+          "id": "9224411",
+          "description_en": "",
+          "description_zh": "",
+          "image": {
+            "source_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOakl5TURVM09BRUVRbXh2WWdBPS0tbCt6Sk5vV1JEMFBveDdHZFF3Nm1ucWpPQTNnTVlDOExrcEF2QVpUQXAxUT0",
+            "local_path": "images/wall-street/9224411.jpg",
+            "width": 1200,
+            "height": 1200
+          },
+          "option_groups": [],
+          "sizes": [],
+          "order": 13,
+          "name_en": "brown sugar tapioca boba",
+          "name_zh": "黑糖珍珠",
+          "price": {
+            "amount": "1.00",
+            "currency": "USD",
+            "display": "$1.00"
+          }
         }
       ]
     },
